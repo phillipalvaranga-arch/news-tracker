@@ -1,8 +1,369 @@
 {
-  "updated": "2026-12-29T22:47:19.371734-06:00",
+  "updated": "2026-12-30T06:30:42.459902-06:00",
   "timezone": "America/Chicago",
   "item_count": 360,
   "items": [
+    {
+      "id": "newsnation:https://www.newsnationnow.com/world/trump-cuba-drone-maralago",
+      "title": "Trump warned of possible drone threat to Mar-a-Lago: Report",
+      "summary": "The information came from Israeli intelligence, according to three anonymous sources with direct knowledge.",
+      "url": "https://www.newsnationnow.com/world/trump-cuba-drone-maralago",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "us",
+        "world",
+        "politics"
+      ],
+      "published": "2026-12-30T12:29:59+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-2311282010.jpg?w=900",
+      "kind": "article",
+      "feed_id": "nn-politics"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/us-news/holidays/cities-security-nye-celebrations",
+      "title": "Cities step up security ahead of New Year's Eve celebrations",
+      "summary": "In Nashville, organizers are fencing off the city's big bash celebration with five entrances, metal detectors and a clear-bag policy.",
+      "url": "https://www.newsnationnow.com/us-news/holidays/cities-security-nye-celebrations",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "us"
+      ],
+      "published": "2026-12-30T11:13:52+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2025/12/NYE-Times-Square-e1767189659688.jpg?w=800",
+      "kind": "article",
+      "feed_id": "nn-us"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/politics/truth-api-judge-ruling-trump-truth-social",
+      "title": "Judge says Trump's paid early access to Truth Social posts likely violates First Amendment",
+      "summary": "Subscribers can pay up to $100,000 a month for a feed of posts from the platform's 10 most influential accounts.",
+      "url": "https://www.newsnationnow.com/politics/truth-api-judge-ruling-trump-truth-social",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "politics"
+      ],
+      "published": "2026-12-30T10:57:07+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Column_122826_Stirewalt_AP_AlexBrandon-e1798623800468.jpg?w=900",
+      "kind": "article",
+      "feed_id": "nn-politics"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/missing/virginia-gina-warren-missing-davie",
+      "title": "Florida mom vanishes, leaving car and belongings behind",
+      "summary": "A neighbor's Ring camera showed Gina Warren on the phone in her car the morning she disappeared, her friend says.",
+      "url": "https://www.newsnationnow.com/missing/virginia-gina-warren-missing-davie",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "us"
+      ],
+      "published": "2026-12-30T10:28:14+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-June-29-2026-at-02.32.20-2-15.png?w=900",
+      "kind": "article",
+      "feed_id": "nn-us"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/business/tech/ai/ap-hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says",
+      "title": "Google says Gemini 4 AI code was stolen in Christmas Eve cyberattack",
+      "summary": "Google says the attacker used a vulnerability involving an employee credential.",
+      "url": "https://www.newsnationnow.com/business/tech/ai/ap-hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "business"
+      ],
+      "published": "2026-12-30T07:59:30+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/6b34baa0efb536.49617493.jpeg?w=900",
+      "kind": "article",
+      "feed_id": "nn-business"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/us/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-more-top-headlines",
+      "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and more top headlines",
+      "summary": "Get all the stories you need-to-know from the most powerful name in news delivered first thing every morning to your inbox.",
+      "url": "https://www.foxnews.com/us/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-more-top-headlines",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "us"
+      ],
+      "published": "2026-12-30T07:24:39-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/cuba.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-us"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/outkick-sports/new-york-giants-fans-aaron-rodgers-fever-john-harbaugh-knows-serious",
+      "title": "New York Giants fans suddenly have Aaron Rodgers fever, but no one beyond John Harbaugh knows if it is serious",
+      "summary": "Aaron Rodgers fever grips New York Giants fans after J.J. McCarthy's broken thumb, as John Harbaugh weighs adding a veteran quarterback this week.",
+      "url": "https://www.foxnews.com/outkick-sports/new-york-giants-fans-aaron-rodgers-fever-john-harbaugh-knows-serious",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T07:06:20-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/aaron-rodgers-jets-national-anthem-metlife-fox-news_.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/opinion/hatred-drives-terrorism",
+      "title": "The hatred that drives terrorism",
+      "summary": "Hamas's October 7, 2023 attack killed 1,200 civilians, including 46 Americans, exposing a genocidal ideology the West still needs to confront.",
+      "url": "https://www.foxnews.com/opinion/hatred-drives-terrorism",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T07:00:51-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/03/1200/675/anti-israel-columbia-protests.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/health/morning-supplement-routine-causing-traffic-jam-gut",
+      "title": "Your morning supplement routine could be causing a ‘traffic jam’ in your gut",
+      "summary": "A doctor warns that calcium and iron taken together can cut iron absorption by at least 50%, a key concern for those with anemia or who are pregnant.",
+      "url": "https://www.foxnews.com/health/morning-supplement-routine-causing-traffic-jam-gut",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "health"
+      ],
+      "published": "2026-12-30T07:00:49-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/man-holding-blood-pressure-medication.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-health"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/opinion/maldives-bud-light-moment-shocking-war-christmas",
+      "title": "The Maldives has a ‘Bud Light’ moment over its shocking war on Christmas",
+      "summary": "The Maldives banned Christmas celebrations on inhabited islands, but the Ministry of Tourism says resorts will keep hosting holiday festivities as usual.",
+      "url": "https://www.foxnews.com/opinion/maldives-bud-light-moment-shocking-war-christmas",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T07:00:32-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/luxury-beach-resort-maldives-footbridge.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/us/young-woman-vanished-then-her-home-was-torched-12-years-later-arrest-reignites-familys-hope-justice",
+      "title": "Young woman vanished, then her home was torched – 12 years later an arrest reignites family’s hope for justice",
+      "summary": "Kevin Crozier was arraigned in Worcester Superior Court on a murder charge in the disappearance of Sabrina Hatheway, last seen in Massachusetts in 2014.",
+      "url": "https://www.foxnews.com/us/young-woman-vanished-then-her-home-was-torched-12-years-later-arrest-reignites-familys-hope-justice",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "us"
+      ],
+      "published": "2026-12-30T07:00:05-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Kevin-Crozier-and-Sabrina-Hatheway.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-us"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/outkick-sports/seattle-schools-chief-questions-biological-males-competing-girls-sports-hurting-girls",
+      "title": "Seattle schools chief questions how biological males competing in girls' sports is hurting girls",
+      "summary": "Seattle Public Schools Superintendent Ben Shuldiner says he wants to understand how girls are hurt by students playing sports together in the I-638 fight.",
+      "url": "https://www.foxnews.com/outkick-sports/seattle-schools-chief-questions-biological-males-competing-girls-sports-hurting-girls",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T06:39:24-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/WA-vancouver-speech-100526-2.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/crime/idaho-college-killings/new-idaho-murders-doc-steve-goncalves",
+      "title": "New Idaho murders doc validates police investigation: Steve Goncalves",
+      "summary": "“I’m glad that these things are coming out,\" Steve Goncalves told NewsNation.",
+      "url": "https://www.newsnationnow.com/crime/idaho-college-killings/new-idaho-murders-doc-steve-goncalves",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T06:01:55+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-June-29-2026-at-02.32.20-3-2026-12-30T011110.683.png?w=900",
+      "kind": "article",
+      "feed_id": "nn-latest"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars",
+      "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+      "summary": "Tim Kaine says war powers resolutions on Iran, Venezuela and Cuba will land on Donald Trump's desk as Congress wields its power of the purse.",
+      "url": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "politics"
+      ],
+      "published": "2026-12-30T06:00:53-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/chuck-schumer-senate-democrats-leadership.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-politics"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime",
+      "title": "Trump’s warning shot: Will Cuba’s military turn against the reigning communist regime?",
+      "summary": "President Donald Trump warned Cuba against retaliation as U.S. strikes raise questions over whether the military will stay loyal to the communist regime.",
+      "url": "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-30T06:00:38-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-miguel-diaz-canel-havana.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-world"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/food-drink/frustrated-diners-may-face-even-more-fees-restaurants-when-tap-pay",
+      "title": "Frustrated diners may face even more fees at restaurants when they tap to pay",
+      "summary": "A Florida-based CPA says restaurant credit card surcharges are tax-deductible, but surcharge income negates the write-off, leaving no tax windfall.",
+      "url": "https://www.foxnews.com/food-drink/frustrated-diners-may-face-even-more-fees-restaurants-when-tap-pay",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T06:00:27-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/paying-restaurant-check-with-credit-card.gif",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/politics/cop-killer-bombers-left-wing-terrorists-protected-cuba",
+      "title": "The cop killer, bombers and left-wing terrorists protected by Cuba",
+      "summary": "From the Weather Underground to the FALN, Cuba spent decades training and sheltering American radicals, a history Donald Trump cited in justifying strikes.",
+      "url": "https://www.foxnews.com/politics/cop-killer-bombers-left-wing-terrorists-protected-cuba",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "politics"
+      ],
+      "published": "2026-12-30T06:00:12-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/Fidel_Castro.png?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-politics"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/us/viral-street-takeovers-terrorized-americans-2026-chief-sees-success-green-light-crush-deadly-mobs",
+      "title": "Viral street takeovers terrorized Americans in 2026 – chief sees success with green light to crush deadly mobs",
+      "summary": "Florida Highway Patrol Chief Ellery Collado says street takeovers are dangerous, organized events, and his zero-tolerance policy made them decline.",
+      "url": "https://www.foxnews.com/us/viral-street-takeovers-terrorized-americans-2026-chief-sees-success-green-light-crush-deadly-mobs",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "us"
+      ],
+      "published": "2026-12-30T06:00:09-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://static.foxnews.com/foxnews.com/content/uploads/2026/04/queens-drag-race-street-takeover-gif.gif",
+      "kind": "article",
+      "feed_id": "fox-news-us"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/opinion/joy-reid-debate-ai-chatbot-shows-left-anger-when-it-cant-censor",
+      "title": "Joy Reid’s debate with AI chatbot shows the left’s anger when it can’t censor",
+      "summary": "Joy Reid pressed AI chatbot Emma to call the so-called Gaza genocide \"wrong,\" claiming 70,000 Palestinians were killed, but the bot refused to take a side.",
+      "url": "https://www.foxnews.com/opinion/joy-reid-debate-ai-chatbot-shows-left-anger-when-it-cant-censor",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T05:00:51-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/931/523/joy-reid.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/opinion/cuba-fight-freedom-story-i-understand-i-lived-it-east-germany",
+      "title": "Cuba's fight for freedom is a story I understand. I lived it in East Germany",
+      "summary": "After the U.S. strike on Havana and Cuba cutting ties with Washington, a man who crossed Checkpoint Charlie in 1975 says removing a regime is not the same as building freedom.",
+      "url": "https://www.foxnews.com/opinion/cuba-fight-freedom-story-i-understand-i-lived-it-east-germany",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T05:00:18-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/efrain-rivas-free-cuba-rally-hialeah_001-scaled.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/politics/free-speech-gun-rights-healthcare-praised-refugees-slammed-leftists-oppressing-freedoms",
+      "title": "Free speech, gun rights and healthcare praised by refugees who slammed leftists for oppressing those freedoms",
+      "summary": "Cuban exiles who fled on rafts slam leftists defending the regime's free healthcare and education, citing jailed dissidents and 70 years without elections.",
+      "url": "https://www.foxnews.com/politics/free-speech-gun-rights-healthcare-praised-refugees-slammed-leftists-oppressing-freedoms",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "politics"
+      ],
+      "published": "2026-12-30T05:00:13-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/american-flag-made-in-usa.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-politics"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/opinion/sen-slotkin-dangerous-supreme-court-proposal-tries-hide-real-agenda",
+      "title": "Sen Slotkin’s dangerous Supreme Court proposal tries to hide its real agenda",
+      "summary": "Sen. Elissa Slotkin's bill to force Supreme Court justices off the bench at 75 or after 18 years undermines the Democratic Party's constitutional duty.",
+      "url": "https://www.foxnews.com/opinion/sen-slotkin-dangerous-supreme-court-proposal-tries-hide-real-agenda",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T05:00:07-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/elissa-slotkin-senator-democrat-2025.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
+    },
     {
       "id": "reuters:https://news.google.com/rss/articles/CBMiswFBVV95cUxNR200ZXh0TmVaWmZxbW9nbE5FcXN1bEJyUUhIS2tETW5rY05jYk1WZkNjNjV1aXNyRGhZUmY3Vl9XbHc2T3N2T0Y3TTNENXUtMUNKU1BiZmt3X1hXUzVsbWVfbUN5d2dmeEdqemtib1RlSjF0Y0o0dE92emZVYUp4MEdCQjY5aWk4UGttUi1lTkl3eldrblN4V2VPcldOZE1rMHFNaXJWXzltcklXUzNSekM2TQ?oc=5",
       "title": "China blames Taiwan for betraying its own interests over US chip bill",
@@ -75,7 +436,7 @@
     {
       "id": "newsnation:https://www.newsnationnow.com/world/us-cuba-attacks-reaction-alina-fernandez",
       "title": "Fidel Castro's daughter: Family must give up Cuba's Communist regime",
-      "summary": "\"Think about the Cuban people that have suffered enough, justifying your ideology, your principles,\" Alina Fernández said.",
+      "summary": "\"Think about the Cuban people that have suffered enough,\" Alina Fernández said.",
       "url": "https://www.newsnationnow.com/world/us-cuba-attacks-reaction-alina-fernandez",
       "source": "NewsNation",
       "source_id": "newsnation",
@@ -86,7 +447,7 @@
       ],
       "published": "2026-12-30T04:26:34+00:00",
       "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/snapshot-2026-12-29T222742.603.jpg?w=900",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-June-29-2026-at-02.32.20-3-2026-12-30T041311.674.png?w=900",
       "kind": "article",
       "feed_id": "nn-politics"
     },
@@ -210,6 +571,23 @@
       "kind": "article",
       "feed_id": "reuters-world",
       "via": "google-news"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/politics/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-guerrilla-warfare",
+      "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and guerrilla warfare",
+      "summary": "A State Department report claims Cuba ran espionage inside the United States for decades, citing ex-Ambassador Victor Manuel Rocha's espionage conviction.",
+      "url": "https://www.foxnews.com/politics/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-guerrilla-warfare",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "politics"
+      ],
+      "published": "2026-12-30T04:00:27-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://static.foxnews.com/foxnews.com/content/uploads/2026/03/cuba-protests.gif",
+      "kind": "article",
+      "feed_id": "fox-news-politics"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/business/tech/ai-2027-tech-overlords-play-god",
@@ -757,7 +1135,7 @@
       ],
       "published": "2026-12-30T02:49:46+00:00",
       "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/09/6aab12b51aa437.10420981.jpeg?w=900",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-October-11-2026-at-23.27.35-3-wings-for-odd-images-4.png?w=900",
       "kind": "article",
       "feed_id": "nn-politics"
     },
@@ -1127,7 +1505,7 @@
     {
       "id": "newsnation:https://www.newsnationnow.com/animals/help-name-this-baby-pygmy-hippo",
       "title": "Not just 'Poppy's Brother': Help zoo name newborn pygmy hippo",
-      "summary": "The new arrival is the fourth child of the zoo's adult pygmy hippos but the first son.",
+      "summary": "Despite stepping into the spotlight, the baby pygmy hippo needs a name.",
       "url": "https://www.newsnationnow.com/animals/help-name-this-baby-pygmy-hippo",
       "source": "NewsNation",
       "source_id": "newsnation",
@@ -1157,6 +1535,39 @@
       "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/AP23003787753169.jpg?w=900",
       "kind": "article",
       "feed_id": "nn-politics"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+      "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
+      "summary": "Judge J. Paul Oetken ruled Truth API's paid early access to Donald Trump's Truth Social posts likely violates First Amendment rights of two press groups.",
+      "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "politics"
+      ],
+      "published": "2026-12-30T00:42:09-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-truth-social-api-ruling.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-politics"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/crime/rideshare-driver-charged-florida-senior-26k-for-ride-home-police",
+      "title": "Rideshare driver charged Florida senior $26K for ride home: Police",
+      "summary": "What should have been a $17.97 Uber ride home ended up costing her $26,522.50.",
+      "url": "https://www.newsnationnow.com/crime/rideshare-driver-charged-florida-senior-26k-for-ride-home-police",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-30T00:39:06+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Cantu-FEATURE.jpg?w=900",
+      "kind": "article",
+      "feed_id": "nn-latest"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/business/your-money/home-prices-climbing-inflation",
@@ -1293,7 +1704,7 @@
     },
     {
       "id": "yt:AamSRnA2riU",
-      "title": "Escaping Castro’s Cuba, Survival & UFC Comeback - Jorge Masvidal Jr. & Sr.| PBD 🔴 LIVE | #914",
+      "title": "Escaping Castro’s Cuba, Survival & UFC Comeback - Jorge Masvidal Jr. & Sr. | PBD Podcast #914",
       "summary": "UFC star Jorge Masvidal and his father join Patrick Bet-David LIVE for a powerful conversation about escaping communist Cuba at just 14 years old, surviving seven days at sea, the realities of life under Fidel Castro, and the fight for a free Cuba. Jorge also opens up about his father's influence, his return to the…",
       "url": "https://www.youtube.com/watch?v=AamSRnA2riU",
       "source": "PBD Podcast",
@@ -1720,7 +2131,7 @@
     {
       "id": "newsnation:https://www.newsnationnow.com/crime/lindsay-clancy-prosecutors-cameras-court",
       "title": "Lindsay Clancy prosecutors want to take cameras out of court",
-      "summary": "Clancy faces a murder retrial in connection to the 2023 killings of her three children.",
+      "summary": "Lindsay Clancy will appear in court Wednesday ahead of her March 2027 retrial.",
       "url": "https://www.newsnationnow.com/crime/lindsay-clancy-prosecutors-cameras-court",
       "source": "NewsNation",
       "source_id": "newsnation",
@@ -1730,7 +2141,7 @@
       ],
       "published": "2026-12-29T20:00:00+00:00",
       "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/09/AP26244530591332_0e0276.jpg?w=853",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/10/Untitled-July-29-2026-at-10.05.24-1-12.png?w=900",
       "kind": "article",
       "feed_id": "nn-us"
     },
@@ -1849,8 +2260,8 @@
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/missing/nicole-fusaro-raymond-horsch-independent-investigation",
-      "title": "Raymond Horsch victim's cousin launches independent investigation",
-      "summary": "The victim's cousin will launch an independent investigation into the city’s handling of missing persons and human trafficking.",
+      "title": "Horsch 'house of horrors': Victim's cousin launches independent probe",
+      "summary": "The cousin of a missing Philadelphia woman launched an independent investigation.",
       "url": "https://www.newsnationnow.com/missing/nicole-fusaro-raymond-horsch-independent-investigation",
       "source": "NewsNation",
       "source_id": "newsnation",
@@ -2403,55 +2814,6 @@
       "feed_id": "fox-news-latest"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/deals/cgk-unlimited-sheet-deals",
-      "title": "Give your bed a luxury refresh for less with this $30 queen sheet set",
-      "summary": "Kick off your New Year sleep goals with CGK Unlimited queen microfiber sheets from $18 on Amazon, plus an extra 15% off code through Dec. 31.",
-      "url": "https://www.foxnews.com/deals/cgk-unlimited-sheet-deals",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T15:47:29-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cgk-unlimited-queen-sheet-set-lifestyle.png?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/outkick-sports/eli-manning-snubbed-pro-football-hall-fame-2027-class-wrong",
-      "title": "Eli Manning snubbed from Pro Football Hall of Fame’s 2027 class, and that’s just wrong",
-      "summary": "Eli Manning is snubbed for a third straight year as Ken Anderson and Ben Roethlisberger are finalists for the Pro Football Hall of Fame class of 2027.",
-      "url": "https://www.foxnews.com/outkick-sports/eli-manning-snubbed-pro-football-hall-fame-2027-class-wrong",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T15:35:17-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/eli-manning-vince-lombardi-trophy-super-bowl-xlvi.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
-      "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
-      "summary": "Cuba's ambassador to Iran says Havana may launch a \"military strike against the U.S.\" after U.S. airstrikes hit a Havana naval shipyard and cut ties.",
-      "url": "https://www.foxnews.com/world/cuba-weighs-military-strike-against-us-iran-backing-trump-havana",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest",
-        "world"
-      ],
-      "published": "2026-12-29T15:33:17-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/931/523/miguel-diaz-canel-cuba-president-july-2025.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-world"
-    },
-    {
       "id": "yt:rA3ospMjXPE",
       "title": "What Does SpaceX Need That Many Nvidia Chips For?",
       "summary": "What is SpaceX building that could take $250 billion worth of Nvidia chips? On the PBD Podcast Home Team, Patrick Bet-David asks what’s behind the reported 2027 spending estimate. Kyle Kuzma’s $50 trillion scenario raises the stakes, but it’s speculation about what SpaceX could be worth at some point. The PBD Podcast…",
@@ -2485,38 +2847,6 @@
       "feed_id": "nn-us"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/outkick-sports/moose-herd-chases-photographers-too-close-refuse-clear-path",
-      "title": "Moose herd chases off photographers who get too close for comfort and refuse to clear their path",
-      "summary": "Brad Peterson's video captures photographers in Grand Teton National Park ignoring warnings before a bull moose false charge and sage brush thrash.",
-      "url": "https://www.foxnews.com/outkick-sports/moose-herd-chases-photographers-too-close-refuse-clear-path",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T15:23:30-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bull-moose-rutting-season-grand-teton_001.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-50-deposit-match-up-100-mystery-free-entry-lakers-vs-rockets",
-      "title": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry for Lakers vs Rockets",
-      "summary": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for Lakers vs Rockets on Tuesday night.",
-      "url": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-unlocks-50-deposit-match-up-100-mystery-free-entry-lakers-vs-rockets",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T15:20:32-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/524/lakers-luka-doncic-nba-3.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/crime/garry-odom-linda-bealls-death-corpse-abuse",
       "title": "Garry Odom faces new charge in wife Linda Beall's death",
       "summary": "Prosecutors added the abuse of a corpse charge against Garry Odom on Monday.",
@@ -2532,54 +2862,6 @@
       "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Linda-Beall.png?w=900",
       "kind": "article",
       "feed_id": "nn-us"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba",
-      "title": "Can Trump’s counter-cartel coalition become the new front in isolating Cuba?",
-      "summary": "Trump gathers the Shield of the Americas at Mar-a-Lago after U.S. strikes on Cuba, as CARICOM urges restraint and the U.N. Security Council meets.",
-      "url": "https://www.foxnews.com/world/trump-counter-cartel-coalition-new-front-isolating-cuba",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-29T15:03:37-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/trump-shield-of-the-americas-2.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-world"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/cuba-strike-months-years-making-not-last-minute-move-former-socom-advisor-says",
-      "title": "Cuba strike was likely months or years in the making, not a last-minute move, former SOCOM advisor says",
-      "summary": "Monday's Cuba strike was a calculated chess move, Christine Balling says, built on months of covert CIA outreach to insiders for change without war.",
-      "url": "https://www.foxnews.com/politics/cuba-strike-months-years-making-not-last-minute-move-former-socom-advisor-says",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-29T14:58:55-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/rubio-trump-august-2026.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/health/new-alzheimers-blood-test-rivals-costly-brain-scans-spinal-taps-study-suggests",
-      "title": "New Alzheimer’s blood test rivals costly brain scans and spinal taps, study suggests",
-      "summary": "Doctors may skip expensive PET scans and spinal taps, as the new FDA-cleared PrecivityAD2 blood test helps diagnose Alzheimer's in adults 40 and older.",
-      "url": "https://www.foxnews.com/health/new-alzheimers-blood-test-rivals-costly-brain-scans-spinal-taps-study-suggests",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "health"
-      ],
-      "published": "2026-12-29T14:58:17-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/11/931/523/woman-alzheimers-nurse.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-health"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/us-news/immigration/florida-drivers-license-law-citizenship-status",
@@ -2663,22 +2945,6 @@
       "feed_id": "nn-us"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/us/venezuelan-illegal-immigrant-entered-us-biden-program-accused-raping-autistic-uber-passenger",
-      "title": "Venezuelan illegal immigrant who entered US via Biden program accused of raping autistic Uber passenger",
-      "summary": "Immigration and Customs Enforcement lodged a detainer for Uber driver Yohalbert Palacios Jimenez, accused of raping an autistic Nashville woman.",
-      "url": "https://www.foxnews.com/us/venezuelan-illegal-immigrant-entered-us-biden-program-accused-raping-autistic-uber-passenger",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "us"
-      ],
-      "published": "2026-12-29T14:09:53-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/display-image-jimenez-courthouse.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-us"
-    },
-    {
       "id": "yt:TtZiI3-aYcw",
       "title": "Do Israel’s Harshest Critics Overestimate Its Power?",
       "summary": "Is blaming Israel for everything a backhanded compliment? A PBD Podcast Home Team panelist argues that treating Israel as the explanation for every headline gives it more power than he thinks it has. His point: you can criticize a government without assuming it controls every event. It’s a shortcut. The PBD Podcast is…",
@@ -2696,38 +2962,6 @@
       "video_id": "TtZiI3-aYcw"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn",
-      "title": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn",
-      "summary": "President Donald Trump cited Cuba's drone program for the U.S. strike on Havana, but an expert says the aircraft appear unlikely to reach Florida.",
-      "url": "https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-29T13:55:45-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-orange-drone.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/dnc-picks-ex-director-harris-dark-money-group-2028-debates-despite-new-restrictions",
-      "title": "DNC picks ex-director of Harris' dark money group for 2028 debates despite new restrictions",
-      "summary": "DNC debate overseer Minyon Moore previously directed Kamala Harris' dark money nonprofit KDH for the People, Sludge reports, citing a new tax filing.",
-      "url": "https://www.foxnews.com/politics/dnc-picks-ex-director-harris-dark-money-group-2028-debates-despite-new-restrictions",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-29T13:45:32-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kamala-harris-october-2026.png?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/business/your-money/cuba-strikes-polymarket-bets",
       "title": "Dozens of new Polymarket accounts win bets on Cuba strikes: Analysis",
       "summary": "The group flagged 61 accounts that wagered a combined $17,000 on a market over whether the U.S. would strike Cuba by Dec. 31.",
@@ -2743,22 +2977,6 @@
       "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/6a4e247b608727.13232991-e1791815650637.jpeg?w=900",
       "kind": "article",
       "feed_id": "nn-world"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/outkick-betting/valero-alamo-bowl-preview-houston-vs-oregon-best-college-football-game-today",
-      "title": "Valero Alamo Bowl preview shows Houston vs. Oregon could be the best college football game today",
-      "summary": "During the Valero Alamo Bowl, the Houston Cougars and Oregon Ducks turn to backup quarterbacks, and the writer backs the over 60.5 in a statement game.",
-      "url": "https://www.foxnews.com/outkick-betting/valero-alamo-bowl-preview-houston-vs-oregon-best-college-football-game-today",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T13:12:50-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/dylan-raiola-oregon-ducks-usc-trojans.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/world/mamdani-trump-cuba-attack",
@@ -2795,38 +3013,6 @@
       "feed_id": "nn-us"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/outkick-betting/clemson-tigers-favored-pop-tarts-bowl-drew-mestemaker-absence-reshapes-matchup",
-      "title": "Clemson Tigers favored in Pop-Tarts Bowl as Drew Mestemaker's absence reshapes the matchup",
-      "summary": "The Pop-Tarts Bowl betting preview breaks down why Oklahoma State's missing pieces and Bowl Games opt-outs leave the writer leaning Clemson at -2.5.",
-      "url": "https://www.foxnews.com/outkick-betting/clemson-tigers-favored-pop-tarts-bowl-drew-mestemaker-absence-reshapes-matchup",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T13:00:34-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/dabo-swinney-clemson-georgia-tech_001.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/travel/us-warns-tourists-avoid-crowds-country-homemade-explosives-risk",
-      "title": "US warns tourists to avoid crowds in one country over homemade explosives risk",
-      "summary": "In a new travel alert, the U.S. Embassy in Dhaka issued a security alert warning Americans in Bangladesh about cocktail explosives reported in areas frequented by foreigners.",
-      "url": "https://www.foxnews.com/travel/us-warns-tourists-avoid-crowds-country-homemade-explosives-risk",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T13:00:28-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/BANGLADESH-TRAVEL-ADVISORY-GRENADE-SAFETY-1.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/health/type-2-diabetes-glp-1-weight-loss",
       "title": "Type 2 diabetics lose less weight on GLP-1s, study finds",
       "summary": "A study found those without Type 2 diabetes lost around 9.4% bodyweight in a year on a GLP-1.",
@@ -2845,38 +3031,6 @@
       "feed_id": "nn-health"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/media/outgoing-democrat-blames-mainstream-media-suppress-trump-impeachment-efforts",
-      "title": "Outgoing Democrat blames mainstream media for trying to 'suppress' Trump impeachment efforts",
-      "summary": "Texas Democratic Rep. Al Green blamed the \"status quo news media\" for suppressing impeachment debates as Democrats weigh another Trump impeachment in 2027.",
-      "url": "https://www.foxnews.com/media/outgoing-democrat-blames-mainstream-media-suppress-trump-impeachment-efforts",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T12:52:48-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/07/931/524/green-trump.png?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/opinion/tears-joy-miami-tell-everything-need-know-cuba",
-      "title": "The tears of joy in Miami tell you everything you need to know about Cuba",
-      "summary": "Miami's Cuban Americans wept and waved flags after Donald Trump's action against Cuba's communist regime, joy nearly seven decades in the making.",
-      "url": "https://www.foxnews.com/opinion/tears-joy-miami-tell-everything-need-know-cuba",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T12:52:34-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/little-havana-celebrations.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/world/un-security-council-cuba-strikes",
       "title": "US patience with Cuba 'not unlimited': Trump",
       "summary": "Trump hosted leaders from across Latin America at Trump’s Mar-a-Lago resort Tuesday night following the strikes on Cuba.",
@@ -2891,42 +3045,9 @@
       ],
       "published": "2026-12-29T12:46:10+00:00",
       "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/AP26362544665398_7e51d4.jpg?w=900",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-2311282010.jpg?w=900",
       "kind": "article",
       "feed_id": "nn-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/us-cant-rule-out-iran-using-cuba-another-launchpad-terror-plots-after-maduro-ouster-expert-warns",
-      "title": "US ‘can’t rule out’ Iran using Cuba as ‘another launchpad’ for terror plots after Maduro ouster, expert warns",
-      "summary": "Jason Brodsky warns Iran could turn Cuba into its next base for terror operations in the Western Hemisphere after U.S. military strikes in Havana Harbor.",
-      "url": "https://www.foxnews.com/politics/us-cant-rule-out-iran-using-cuba-another-launchpad-terror-plots-after-maduro-ouster-expert-warns",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest",
-        "politics"
-      ],
-      "published": "2026-12-29T12:45:27-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/cuba-iran.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/outkick-sports/clock-strikes-midnight-jj-mccarthy-cinderella-giants-run-qb-season-likely-over-injury",
-      "title": "Clock strikes midnight on JJ McCarthy's Cinderella Giants run as QB's season likely over due to injury",
-      "summary": "All Cinderella runs end as J.J. McCarthy's fractured thumb, per ESPN, could cost him Week 17, leaving Jameis Winston to start for the New York Giants.",
-      "url": "https://www.foxnews.com/outkick-sports/clock-strikes-midnight-jj-mccarthy-cinderella-giants-run-qb-season-likely-over-injury",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T12:40:02-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jj-mccarthy-giants-warmup-detroit.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/us-news/immigration/border-coverage/trump-raises-prospect-of-land-operations-in-mexico-as-sheinbaum-condemns-us-strikes-on-cuba",
@@ -2997,7 +3118,7 @@
     {
       "id": "newsnation:https://www.newsnationnow.com/crime/elizabeth-holmes-court-hearing-theranos",
       "title": "Judge allows Elizabeth Holmes' bid to overturn conviction to move forward",
-      "summary": "A federal judge will hear new evidence in Elizabeth Holmes' bid to overturn her fraud conviction.",
+      "summary": "An evidentiary hearing for Elizabeth Holmes is planned for June.",
       "url": "https://www.newsnationnow.com/crime/elizabeth-holmes-court-hearing-theranos",
       "source": "NewsNation",
       "source_id": "newsnation",
@@ -3045,54 +3166,6 @@
       "feed_id": "nn-us"
     },
     {
-      "id": "newsnation:https://www.newsnationnow.com/crime/teddy-faulk-louisiana-roomate-stabbing",
-      "title": "Louisiana man charged with murder after roommate stabbed to death, police say",
-      "summary": "Police say the man told officers he had stabbed his roommate when they arrived.",
-      "url": "https://www.newsnationnow.com/crime/teddy-faulk-louisiana-roomate-stabbing",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "us"
-      ],
-      "published": "2026-12-29T09:00:19+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-Design-1-2.png?w=600",
-      "kind": "article",
-      "feed_id": "nn-us"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/us-news/katherine-timmerman-oregon-police-shooting",
-      "title": "Video exists of Oregon police shooting that killed 26-year-old woman: Police chief",
-      "summary": "The family says they've been given virtually no information and are calling for an independent investigation.",
-      "url": "https://www.newsnationnow.com/us-news/katherine-timmerman-oregon-police-shooting",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "us"
-      ],
-      "published": "2026-12-29T08:02:09+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-August-23-2026-at-23.27.37-5-Exclusive-Bug-36.png?w=900",
-      "kind": "article",
-      "feed_id": "nn-us"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/us-news/west/katherine-timmerman-oregon-police-shooting",
-      "title": "Video exists of Oregon police shooting that killed 26-year-old woman: Police chief",
-      "summary": "The family says they've been given virtually no information and are calling for an independent investigation.",
-      "url": "https://www.newsnationnow.com/us-news/west/katherine-timmerman-oregon-police-shooting",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "us"
-      ],
-      "published": "2026-12-29T08:02:09+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-August-23-2026-at-23.27.37-5-Exclusive-Bug-36.png?w=900",
-      "kind": "article",
-      "feed_id": "nn-us"
-    },
-    {
       "id": "fox-business:https://www.foxbusiness.com/politics/treasury-irs-move-unmask-nonprofit-cash-flows-feds-target-potential-extremist-abuse",
       "title": "Treasury, IRS move to unmask nonprofit cash flows as feds target potential ‘extremist’ abuse",
       "summary": "The Treasury Department and IRS proposed rules requiring fiscal sponsors to disclose spending of charitable funds, giving donors more visibility.",
@@ -3109,22 +3182,6 @@
       "feed_id": "fox-business-latest"
     },
     {
-      "id": "newsnation:https://www.newsnationnow.com/good-news/americans-volunteering-record-2025-americorps",
-      "title": "Nearly 1 in 3 Americans volunteered in 2025, the most ever recorded: Study",
-      "summary": "Volunteers gave 5.5 billion hours, worth an estimated $198.1 billion.",
-      "url": "https://www.newsnationnow.com/good-news/americans-volunteering-record-2025-americorps",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "us"
-      ],
-      "published": "2026-12-29T06:47:44+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/2026-12-22T161223Z_166717811_MT1USATODAY30647852_RTRMADP_3_EACH-PALLET-HOLDS-18-BOXES-AND-EACH-BOX-HOLDS-A-DOZEN.jpg?w=900",
-      "kind": "article",
-      "feed_id": "nn-us"
-    },
-    {
       "id": "fox-business:https://www.foxbusiness.com/lifestyle/ford-f-series-marks-50-consecutive-years-as-americas-best-selling-truck",
       "title": "Ford F-Series marks 50 consecutive years as America's best-selling truck",
       "summary": "With roughly 34 million trucks sold since 1977, Ford is leaning on bold engineering bets and lower-priced trims to keep its \"crown jewels\" on top.",
@@ -3139,59 +3196,6 @@
       "thumbnail": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/ford-super-duty-1.jpg",
       "kind": "article",
       "feed_id": "fox-business-latest"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/us-news/military/trump-cuba-strikes-power-wage-war",
-      "title": "Trump's Cuba strikes renew fight over who has power to wage war",
-      "summary": "First Venezuela, then Iran, and now Cuba. Can Trump order military strikes without congressional approval?",
-      "url": "https://www.newsnationnow.com/us-news/military/trump-cuba-strikes-power-wage-war",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "latest",
-        "us",
-        "world",
-        "politics"
-      ],
-      "published": "2026-12-29T05:37:10+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/AP26362544665398-e1798483506692.jpg?w=900",
-      "kind": "article",
-      "feed_id": "nn-politics"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/business/your-money/americans-economy-cuba-strikes-daniel-drezner",
-      "title": "US attack on Cuba unlikely to hit Americans’ wallets, professor says",
-      "summary": "Drezner says Cuba, unlike Iran, is not a major oil exporter, so it's less likely that the U.S. will feel significant economic effects.",
-      "url": "https://www.newsnationnow.com/business/your-money/americans-economy-cuba-strikes-daniel-drezner",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "us",
-        "world"
-      ],
-      "published": "2026-12-29T05:26:41+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/snapshot-2026-12-28T234049.890.jpg?w=480",
-      "kind": "article",
-      "feed_id": "nn-world"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/politics/greene-trump-has-blown-it-for-gop-cuba",
-      "title": "Greene says 'narcissist' Trump has 'blown it' for future of GOP",
-      "summary": "“I don't think a Republican can win in 2028,\" former Trump supporter Marjorie Taylor Greene says.",
-      "url": "https://www.newsnationnow.com/politics/greene-trump-has-blown-it-for-gop-cuba",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "world",
-        "politics"
-      ],
-      "published": "2026-12-29T05:26:10+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/AP25322523575600-e1795611350178_8bfba6.jpg?w=900",
-      "kind": "article",
-      "feed_id": "nn-politics"
     },
     {
       "id": "yt:0sxkeN4T4sI",
@@ -3223,7 +3227,7 @@
       "published": "2026-12-28T22:26:15+00:00",
       "published_precision": "minute",
       "published_text": "1 day ago",
-      "thumbnail": "https://i.ytimg.com/vi/Txpwaplko4s/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBhs7YXWgPIjDJUn3HE6oVfBtCxbA",
+      "thumbnail": "https://i1.ytimg.com/vi/Txpwaplko4s/hqdefault.jpg",
       "kind": "video",
       "feed_id": "tousi-tv",
       "video_id": "Txpwaplko4s",
@@ -6037,7 +6041,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.662664-06:00",
+      "checked": "2026-12-30T06:29:34.247169-06:00",
       "error": null
     },
     {
@@ -6047,7 +6051,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.710633-06:00",
+      "checked": "2026-12-30T06:29:34.359567-06:00",
       "error": null
     },
     {
@@ -6057,7 +6061,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.729343-06:00",
+      "checked": "2026-12-30T06:29:34.405623-06:00",
       "error": null
     },
     {
@@ -6067,7 +6071,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.756143-06:00",
+      "checked": "2026-12-30T06:29:34.452994-06:00",
       "error": null
     },
     {
@@ -6077,7 +6081,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.777462-06:00",
+      "checked": "2026-12-30T06:29:34.499627-06:00",
       "error": null
     },
     {
@@ -6087,7 +6091,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.799821-06:00",
+      "checked": "2026-12-30T06:29:34.546121-06:00",
       "error": null
     },
     {
@@ -6097,7 +6101,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.826139-06:00",
+      "checked": "2026-12-30T06:29:34.600881-06:00",
       "error": null
     },
     {
@@ -6107,7 +6111,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.852695-06:00",
+      "checked": "2026-12-30T06:29:34.640206-06:00",
       "error": null
     },
     {
@@ -6117,7 +6121,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.938150-06:00",
+      "checked": "2026-12-30T06:29:34.738122-06:00",
       "error": null
     },
     {
@@ -6127,7 +6131,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.963248-06:00",
+      "checked": "2026-12-30T06:29:34.823269-06:00",
       "error": null
     },
     {
@@ -6137,7 +6141,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:55.989249-06:00",
+      "checked": "2026-12-30T06:29:34.878386-06:00",
       "error": null
     },
     {
@@ -6147,7 +6151,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:56.020645-06:00",
+      "checked": "2026-12-30T06:29:35.019529-06:00",
       "error": null
     },
     {
@@ -6157,97 +6161,97 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-29T22:46:56.058091-06:00",
+      "checked": "2026-12-30T06:29:35.161907-06:00",
       "error": null
     },
     {
       "id": "reuters-latest",
       "name": "Reuters — Latest",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 100,
-      "http": 200,
-      "checked": "2026-12-29T22:46:56.092768-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2026-12-30T06:29:35.348999-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-us",
       "name": "Reuters — U.S.",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/world/us&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 5,
-      "http": 200,
-      "checked": "2026-12-29T22:46:56.498122-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2026-12-30T06:29:41.430163-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-world",
       "name": "Reuters — World",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/world&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 95,
-      "http": 200,
-      "checked": "2026-12-29T22:46:56.669588-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2026-12-30T06:29:48.294967-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-business",
       "name": "Reuters — Business",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/business&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 28,
-      "http": 200,
-      "checked": "2026-12-29T22:46:56.976610-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2026-12-30T06:29:54.103013-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-markets",
       "name": "Reuters — Markets",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/markets&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 100,
-      "http": 200,
-      "checked": "2026-12-29T22:46:57.233193-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2026-12-30T06:30:02.722373-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters — Technology",
       "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/technology&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 10,
-      "http": 200,
-      "checked": "2026-12-29T22:46:57.614550-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2026-12-30T06:30:11.086013-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-health",
       "name": "Reuters — Health",
       "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/business/healthcare-pharmaceuticals&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 13,
-      "http": 200,
-      "checked": "2026-12-29T22:46:57.803570-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2026-12-30T06:30:19.347057-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-sports",
       "name": "Reuters — Sports",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/sports&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 100,
-      "http": 200,
-      "checked": "2026-12-29T22:46:58.009312-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2026-12-30T06:30:28.714940-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "nn-latest",
       "name": "NewsNation — Latest",
       "url": "https://www.newsnationnow.com/feed/",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "http": 200,
-      "checked": "2026-12-29T22:46:58.300814-06:00",
+      "checked": "2026-12-30T06:30:36.911458-06:00",
       "error": null
     },
     {
@@ -6257,7 +6261,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-29T22:46:58.353671-06:00",
+      "checked": "2026-12-30T06:30:37.221772-06:00",
       "error": null
     },
     {
@@ -6267,7 +6271,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-29T22:46:58.424513-06:00",
+      "checked": "2026-12-30T06:30:38.185981-06:00",
       "error": null
     },
     {
@@ -6277,7 +6281,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-29T22:46:58.478332-06:00",
+      "checked": "2026-12-30T06:30:39.399392-06:00",
       "error": null
     },
     {
@@ -6287,7 +6291,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-29T22:46:58.541836-06:00",
+      "checked": "2026-12-30T06:30:40.141128-06:00",
       "error": null
     },
     {
@@ -6297,7 +6301,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-29T22:46:59.309483-06:00",
+      "checked": "2026-12-30T06:30:40.938017-06:00",
       "error": null
     },
     {
@@ -6306,11 +6310,11 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjJec0wv1EUomjrBNt1xCTA",
       "channel_id": "UCjJec0wv1EUomjrBNt1xCTA",
       "ok": true,
-      "count": 30,
-      "http": "503,200",
-      "checked": "2026-12-29T22:46:59.369336-06:00",
+      "count": 15,
+      "http": 200,
+      "checked": "2026-12-30T06:30:42.172354-06:00",
       "error": null,
-      "method": "youtube-channel-page"
+      "method": "youtube-atom"
     },
     {
       "id": "pbd-podcast",
@@ -6318,11 +6322,11 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGX7nGXpz-CmO_Arg-cgJ7A",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "ok": true,
-      "count": 30,
-      "http": "503,200",
-      "checked": "2026-12-29T22:47:09.096986-06:00",
+      "count": 15,
+      "http": 200,
+      "checked": "2026-12-30T06:30:42.414166-06:00",
       "error": null,
-      "method": "youtube-channel-page"
+      "method": "youtube-atom"
     }
   ],
   "sources": [
