@@ -1,8 +1,1177 @@
 {
-  "updated": "2026-12-30T18:49:41.222708-06:00",
+  "updated": "2026-12-31T01:38:00.550872-06:00",
   "timezone": "America/Chicago",
   "item_count": 360,
   "items": [
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+      "title": "Trump imposes 15% import duty on refined copper from January 1",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "business"
+      ],
+      "published": "2026-12-31T07:23:29+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
+      "title": "Iran says seven tankers caught fire after hitting naval mines in Hormuz",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHg4eGctbkJjNGFsZFBPc045dlpLNzJBbjdrR3FNRkRPRnNFei1nalJxdE1CTlREazNULXFoX045Tm5zZ29WY0lIYnlmSVN6dGNhMTZiYlkwVVU4Yzdab29ZbG1yZC0xclp2WWg4ck9PUGV3WHdYX2hUaDRQMVpPYk5EdG96Qjg0Zl9zQ1d0eHBGZHp3TDZPbV9adHFyYzhjR29CYl9oU1RncWQySUxSdGJRVTRNRWNsa0R2REFXSQ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world"
+      ],
+      "published": "2026-12-31T07:22:21+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5",
+      "title": "Man shoots dead a nine-year-old Roma girl in Hungary",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world"
+      ],
+      "published": "2026-12-31T07:17:31+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMioAFBVV95cUxPQWFObDl5dE1hWDhUOXVzQUhGdDFqZmszcEs4YTlocFh6dEhSWE5NUTZJeFBIUTY5eUtyTVdKdzlQQzdhb0tjNHZJMTRlMEg5WThGRmwwdnlvNzQ5M3ZBTnZXWkpqbURVeFViblhvdWFlTmM1dWZ6TnRmMHg2WEc2M09KYWZkOFV3ZmhzRlZ3MmFCbVZRVy1hVVBTeTI3X1pF?oc=5",
+      "title": "New Zealand's Smith chuffed after Wagner praise",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQWFObDl5dE1hWDhUOXVzQUhGdDFqZmszcEs4YTlocFh6dEhSWE5NUTZJeFBIUTY5eUtyTVdKdzlQQzdhb0tjNHZJMTRlMEg5WThGRmwwdnlvNzQ5M3ZBTnZXWkpqbURVeFViblhvdWFlTmM1dWZ6TnRmMHg2WEc2M09KYWZkOFV3ZmhzRlZ3MmFCbVZRVy1hVVBTeTI3X1pF?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T07:15:20+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5",
+      "title": "Survivors of Swiss New Year bar fire struggle to heal one year on",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world"
+      ],
+      "published": "2026-12-31T07:12:09+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb0lOME5STzFSZ1JLc19BejF6cW9aaHZISk52cUFfNjY3SHNKMEpCaEpzcU9jcEdXRmJubkdraEE2eVZJUWQya0JURmhVOGNyM25Ea0FlQ1hlNWhQbW1nWlNxRTREWHlFeHRKYlpwUm01cUdXOWpseHJ1RjNQei1zSnMzWWM3UTFJRnZqRDgxcTE0NEhwQ0RVeXd6RmFSbUwzZ0pGbzBfY3NLT2JwZmR0WDJCbU9hemg2c3VZb1hHVjFoMGVtTDFfVXk5ck9uZzZRVFhZ?oc=5",
+      "title": "South Africa confirms Zika virus case in traveller returning from Vietnam",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb0lOME5STzFSZ1JLc19BejF6cW9aaHZISk52cUFfNjY3SHNKMEpCaEpzcU9jcEdXRmJubkdraEE2eVZJUWQya0JURmhVOGNyM25Ea0FlQ1hlNWhQbW1nWlNxRTREWHlFeHRKYlpwUm01cUdXOWpseHJ1RjNQei1zSnMzWWM3UTFJRnZqRDgxcTE0NEhwQ0RVeXd6RmFSbUwzZ0pGbzBfY3NLT2JwZmR0WDJCbU9hemg2c3VZb1hHVjFoMGVtTDFfVXk5ck9uZzZRVFhZ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "business",
+        "health"
+      ],
+      "published": "2026-12-31T06:53:20+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-health",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5",
+      "title": "Indian rupee set for worst month since March as dollar, oil harden",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTWNsTFhoeVpwdmp0NGNITjRzM2thOE9aUWtsTDdYREJsaW1yQm13NzlNX2JqTmVHMHkxVnB5RFdVV2cwQWUxNzVMTUFpMXlKa3JuSUVkWUVVUVo3cWFEcXhXaThpcWhUM04wdS1sZU5pVWVldk85MnNsLUdGUEMtb2xWMXlsNkZyQ01QUTlxc2ExRnl5UWRxUFZhdWRRR0FUaGZMN2RmZw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world"
+      ],
+      "published": "2026-12-31T06:30:22+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDBQWkRIUkdESTdCLUJlQTJTdS1QS3hBRnRKMnZZRTAxZy1UM0ZDZy1PdjJUVXhqNHozbDdjSHhxZzJqZWFUVU5NRGx2clhwaGpKMUNUVG5WNWduaDdBbjRyeGVkci12V1k2SWV2S1lZT2lYZlE3YWRua1hKSTFBeVZLQ3ZBYUFYbHBjVnMyTC1jVWZWZmd6V09KbDREcTVJWVZCcmhGXzRTbEZmX0VZT213R2hPS2haSWc?oc=5",
+      "title": "From Gucci to Abercrombie, corporate bosses' remarks that backfired",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDBQWkRIUkdESTdCLUJlQTJTdS1QS3hBRnRKMnZZRTAxZy1UM0ZDZy1PdjJUVXhqNHozbDdjSHhxZzJqZWFUVU5NRGx2clhwaGpKMUNUVG5WNWduaDdBbjRyeGVkci12V1k2SWV2S1lZT2lYZlE3YWRua1hKSTFBeVZLQ3ZBYUFYbHBjVnMyTC1jVWZWZmd6V09KbDREcTVJWVZCcmhGXzRTbEZmX0VZT213R2hPS2haSWc?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "business"
+      ],
+      "published": "2026-12-31T06:23:19+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
+      "title": "Trump's Cuba strikes open new chapter with no clear endgame",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "us",
+        "world"
+      ],
+      "published": "2026-12-31T06:15:16+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMivwFBVV95cUxQdnMybndvYU95MTZsOXl6U0N4TndqY09ZVU1ub1VPcC1sOTREOFpKT1JnWTZvWmJEU2Y5ZGx5aFpSU25MZEkwT1BXUUJaSS1FTFozRUs5QzE4bVJsVS1aaVlPcmxZRjhlOHNnYjFrRWVWWloxRUZGeHBnZVdEbEVJSzNtT2RKSURLQXVvNC04bEhfeGpETzRWQTMwN1dkb01FYUowLXpOd2pNRmFoMjZBVlBzTHhNQkhucUFxbTM5cw?oc=5",
+      "title": "Brandon Williams' late surge lifts Warriors to victory over Rockets",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdnMybndvYU95MTZsOXl6U0N4TndqY09ZVU1ub1VPcC1sOTREOFpKT1JnWTZvWmJEU2Y5ZGx5aFpSU25MZEkwT1BXUUJaSS1FTFozRUs5QzE4bVJsVS1aaVlPcmxZRjhlOHNnYjFrRWVWWloxRUZGeHBnZVdEbEVJSzNtT2RKSURLQXVvNC04bEhfeGpETzRWQTMwN1dkb01FYUowLXpOd2pNRmFoMjZBVlBzTHhNQkhucUFxbTM5cw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T06:10:43+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T06:09:10+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
+      "title": "Reaction to US imposing import tariffs on refined copper",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world"
+      ],
+      "published": "2026-12-31T06:05:00+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhrd2JMY2NWeFFZRUstUkF1c0dLN0ZLVVdReE13c2gtV2J0d2FORTZqV3o3VVlkYVREdnE3MnRQRUVkTUx3V2xPUDcxMEdoeHJ0Vk5vMGtvSXRZVm9oclJPTlNkUXROSE9xbWhPNDJZWGdRam5MbVY3T0ppcERJNzVWR3lWeXFaNDM4WWhBMTE1dl9udVJyb0NxQVl4Zw?oc=5",
+      "title": "23 dead, more than two dozen injured in Turkey bus accident",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhrd2JMY2NWeFFZRUstUkF1c0dLN0ZLVVdReE13c2gtV2J0d2FORTZqV3o3VVlkYVREdnE3MnRQRUVkTUx3V2xPUDcxMEdoeHJ0Vk5vMGtvSXRZVm9oclJPTlNkUXROSE9xbWhPNDJZWGdRam5MbVY3T0ppcERJNzVWR3lWeXFaNDM4WWhBMTE1dl9udVJyb0NxQVl4Zw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T05:59:06+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiogFBVV95cUxPdm1BVWwzbTYyREZVVEhlWkdsYmFjQml3X3BrXzJWRG1TalZVdEZJbnYxTk5kOV9aY19wVVkzSms5ZjkzTXNncTZyblJYVEZON25tTU5kTVc1SDFINnpPQVpFc0VtcjQ0UHRSckFjTkVnOGw0bnI4VEZfMFU4dl9fanhBa3dZQTdTRkRtYXNrZWh6TUh3Yk95Ui1PZTluak5MVGc?oc=5",
+      "title": "Kings rally past Maple Leafs for fourth straight win",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdm1BVWwzbTYyREZVVEhlWkdsYmFjQml3X3BrXzJWRG1TalZVdEZJbnYxTk5kOV9aY19wVVkzSms5ZjkzTXNncTZyblJYVEZON25tTU5kTVc1SDFINnpPQVpFc0VtcjQ0UHRSckFjTkVnOGw0bnI4VEZfMFU4dl9fanhBa3dZQTdTRkRtYXNrZWh6TUh3Yk95Ui1PZTluak5MVGc?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T05:54:47+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenpra2xLRmZBSVM4YnI0M0k5Zk1sMGdVNUdybDdxamRHOE95cXljeTdDcXQ1YnlzeEpOT1F1a0pFeDNlYmd0TUlIOGVHOUVPbW5oZkhmbmRzVVBBU3MxTW90cmpHRmotMkVXSmYtNktSUVMtc0tCN2t6a0h2d2l4dHhyOEN1UUlRT2QxZ3Bla0FzdWtsZmlIVlNQZVJVeEhsRmVUYldBMWFzWVFMdGItYnd5M25TY2hZbE1JNjNRdEU?oc=5",
+      "title": "Malaysian royals' growing influence tests limits of constitutional power",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenpra2xLRmZBSVM4YnI0M0k5Zk1sMGdVNUdybDdxamRHOE95cXljeTdDcXQ1YnlzeEpOT1F1a0pFeDNlYmd0TUlIOGVHOUVPbW5oZkhmbmRzVVBBU3MxTW90cmpHRmotMkVXSmYtNktSUVMtc0tCN2t6a0h2d2l4dHhyOEN1UUlRT2QxZ3Bla0FzdWtsZmlIVlNQZVJVeEhsRmVUYldBMWFzWVFMdGItYnd5M25TY2hZbE1JNjNRdEU?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world"
+      ],
+      "published": "2026-12-31T05:54:17+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+      "title": "Gold heads for worst year since 2013 as rate hikes dim its shine",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world",
+        "latest"
+      ],
+      "published": "2026-12-31T05:54:10+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/health/poopmaxxing-fibermaxxing-gut-health-trend",
+      "title": "Poopmaxxing explained, and what experts say about the gut health trend",
+      "summary": "Maxxing is Dictionary.com's word of the year.",
+      "url": "https://www.newsnationnow.com/health/poopmaxxing-fibermaxxing-gut-health-trend",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "health"
+      ],
+      "published": "2026-12-31T05:51:38+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2025/09/sittingontoiletGettyImages-1665519771-e1757090605313.jpg?w=800",
+      "kind": "article",
+      "feed_id": "nn-health"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "business"
+      ],
+      "published": "2026-12-31T05:49:37+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMitAFBVV95cUxNUEtOWl9zV3N0RmswUXBfdFJPMm5pdU5uWGZCY2lyMWZ6ZXp0NWJKMjh5UkFocHlRWnNhblkyZzVWdjdfU056cXJySTloRzlfOVJGZ0FxYkRVbEFVak1yWm4yVG5hUEk1aTdpaVBOUDE2SDNpbWs0Vi01RlhVbjFpRE1aVWxSS242RWlGMXFiUjhVOFQ3Z1VCLTgwb05HX3Y0Y29xQXh6QTVOR29nOTBnM2ZiMkE?oc=5",
+      "title": "Drew O'Connor's goal after 8 seconds propels Canucks past Kraken",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUEtOWl9zV3N0RmswUXBfdFJPMm5pdU5uWGZCY2lyMWZ6ZXp0NWJKMjh5UkFocHlRWnNhblkyZzVWdjdfU056cXJySTloRzlfOVJGZ0FxYkRVbEFVak1yWm4yVG5hUEk1aTdpaVBOUDE2SDNpbWs0Vi01RlhVbjFpRE1aVWxSS242RWlGMXFiUjhVOFQ3Z1VCLTgwb05HX3Y0Y29xQXh6QTVOR29nOTBnM2ZiMkE?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T05:49:21+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "title": "Trump's Taiwan comments become backdrop to annual speech by China's Xi",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T05:42:44+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXpPZmxIaDhkUElrRzBuT1ZoQ01ZazVzSWxSOWVNMm11RnBZdWgyNnpxZ0JaOFozR1RzNVhwOUlVa1dSUnFHTEJONnN4dXV4UzdGdUEycUNXdkJMM1pjV2huYTdLbTZWdGVlM0xFbkJkYXBxNVFQOG55UHAwWGR6LWJKdklVOHRITmVqRHg3TW1LOWEzTmdXQjFOUV9MTDFpc0JxOGJCWlgxRG55dnVfMGVxbGFIemct?oc=5",
+      "title": "OG Anunoby nets 25 as Knicks capture see-saw battle with Jazz",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXpPZmxIaDhkUElrRzBuT1ZoQ01ZazVzSWxSOWVNMm11RnBZdWgyNnpxZ0JaOFozR1RzNVhwOUlVa1dSUnFHTEJONnN4dXV4UzdGdUEycUNXdkJMM1pjV2huYTdLbTZWdGVlM0xFbkJkYXBxNVFQOG55UHAwWGR6LWJKdklVOHRITmVqRHg3TW1LOWEzTmdXQjFOUV9MTDFpc0JxOGJCWlgxRG55dnVfMGVxbGFIemct?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T05:41:21+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjhsaERWdWxEQ2R4UFFIb1lWVTg3ZUNJclNNWEtNVVQ0QkR5RWxfaWdXaldmYTR0a29YNVpxMFJESzNxOTBHYUs1M2lPU3ZHTTVHbk5ZTkFDRkhJR3lvNDVVMnY2Z0Y4MXdqb2hVZGlWdExyZENWbWRWUkdNR3d2WTQ4cDRWZTQxckRzN3UyVjVpeGl6SWRXODFNWEFiMWNia25wNkZ3elROanl2VVljNmVETVNJdXM3Q1psRGFpanRVclBKOE5DY0p3cw?oc=5",
+      "title": "European offshore wind projects including BP, TotalEnergies risk cancellation, FT reports",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYjhsaERWdWxEQ2R4UFFIb1lWVTg3ZUNJclNNWEtNVVQ0QkR5RWxfaWdXaldmYTR0a29YNVpxMFJESzNxOTBHYUs1M2lPU3ZHTTVHbk5ZTkFDRkhJR3lvNDVVMnY2Z0Y4MXdqb2hVZGlWdExyZENWbWRWUkdNR3d2WTQ4cDRWZTQxckRzN3UyVjVpeGl6SWRXODFNWEFiMWNia25wNkZ3elROanl2VVljNmVETVNJdXM3Q1psRGFpanRVclBKOE5DY0p3cw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "business"
+      ],
+      "published": "2026-12-31T05:33:44+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMixgFBVV95cUxQQV9OTmQ5UFdPRm90TDIycHlWalNISnBUVC1ORFRBNWdwNDRWZl9DbDU5aHE0R2t6MGtZRjhiWG1LczNQRkt4QmRDVktLS0pBMldCbVdIZC15bkFLbDc1RktWcGhEMnVuNkRwUjBxVVZORUFKU0R5blZrb2otVlAtbTdpR0FXQy0zYXllWEg4VUhwUDVLZ3hUNE4xajhOREpuTGt1b3ZkaW1GdFpoSV9fd0M0eFZiOEFRNFZJRk8yeGJZQTlMMnc?oc=5",
+      "title": "India's Yes Bank shares drop after $7.5 billion SMBC deal sparks dilution concerns",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQV9OTmQ5UFdPRm90TDIycHlWalNISnBUVC1ORFRBNWdwNDRWZl9DbDU5aHE0R2t6MGtZRjhiWG1LczNQRkt4QmRDVktLS0pBMldCbVdIZC15bkFLbDc1RktWcGhEMnVuNkRwUjBxVVZORUFKU0R5blZrb2otVlAtbTdpR0FXQy0zYXllWEg4VUhwUDVLZ3hUNE4xajhOREpuTGt1b3ZkaW1GdFpoSV9fd0M0eFZiOEFRNFZJRk8yeGJZQTlMMnc?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world"
+      ],
+      "published": "2026-12-31T05:31:33+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T05:21:38+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXc5NkF2d2hLUWtQOGV0UXI2ZTdvRlpPSU44eVFRYUtLQ3NwMVAyTndaOTVIUVg0cjdFMEVGLWJaeE1uV1M3NlVSYTQzMFZoRFlNYnd5bHQ0U0tJUGQ2dkZyVUNHa2tlT19pVlFHTzVyeWpTeF9WemgzUktEMm1jYXhUUzZIRVl4dERPWTVIaFBBZjZiY0JjMU1qeFM3dWdzV1lQWEdIQWN4ZFdlS1ZuOWNFemNTVkdHVGlkaA?oc=5",
+      "title": "Middle East diesel exports likely hit multi-year low in 2026, data shows",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXc5NkF2d2hLUWtQOGV0UXI2ZTdvRlpPSU44eVFRYUtLQ3NwMVAyTndaOTVIUVg0cjdFMEVGLWJaeE1uV1M3NlVSYTQzMFZoRFlNYnd5bHQ0U0tJUGQ2dkZyVUNHa2tlT19pVlFHTzVyeWpTeF9WemgzUktEMm1jYXhUUzZIRVl4dERPWTVIaFBBZjZiY0JjMU1qeFM3dWdzV1lQWEdIQWN4ZFdlS1ZuOWNFemNTVkdHVGlkaA?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "business"
+      ],
+      "published": "2026-12-31T05:19:43+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "us",
+        "world"
+      ],
+      "published": "2026-12-31T05:19:00+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "title": "Stocks drift, dollar stands tall as AI worries loom over 2027",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T05:11:01+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3h6aElEWTJaaEVyMWNXY1RVYjRFdkFLM2I0YjVzVjktTW1VUjR2SHliUmNYVUp1T2VycDJzY3paSk82YkVENTZiUXNHdTFZUF9ZTnptRnFNTUZvRFNWUlBIN19oXzVaWkJWVW4yNXlsX2swTkx2ZElicjliR0h3a2M5MU5waWJsVmFDQW81TFZYOVdfU2FIbENhaks2RmlFSjBDaU5taGQ0OFZLTjliN2lFYUtsMkJiZWlKZmk0TTFWTnhZOU9JZ2lJTQ?oc=5",
+      "title": "India proposes local battery storage equipment rules, would allow imported cells",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ3h6aElEWTJaaEVyMWNXY1RVYjRFdkFLM2I0YjVzVjktTW1VUjR2SHliUmNYVUp1T2VycDJzY3paSk82YkVENTZiUXNHdTFZUF9ZTnptRnFNTUZvRFNWUlBIN19oXzVaWkJWVW4yNXlsX2swTkx2ZElicjliR0h3a2M5MU5waWJsVmFDQW81TFZYOVdfU2FIbENhaks2RmlFSjBDaU5taGQ0OFZLTjliN2lFYUtsMkJiZWlKZmk0TTFWTnhZOU9JZ2lJTQ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "business"
+      ],
+      "published": "2026-12-31T05:10:38+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
+      "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-31T05:09:10+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-latest",
+      "via": "google-news"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/crime/idaho-college-killings/bryan-kohberger-evidence-victims-darren-gilbertson",
+      "title": "Bryan Kohberger investigator says evidence showed no ties to his victims",
+      "summary": "Kohberger's sisters' remarks caught Gilbertson’s attention, prompting him to clarify the conclusions he reached while investigating the case.",
+      "url": "https://www.newsnationnow.com/crime/idaho-college-killings/bryan-kohberger-evidence-victims-darren-gilbertson",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-31T05:06:29+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-June-29-2026-at-02.32.20-3-2026-12-30T233500.490.png?w=900",
+      "kind": "article",
+      "feed_id": "nn-latest"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTNaeDkycXZ5SUtKUktza2JEdWF1WUNhdFlsZ2dFbkwyc1g0eGZ0b1BVYmhPMTZEX3hQckVTQ3RoX0ZGLWJRSnUxYXZOSnRfZnY1NXpCZHVhQk9KUUhnYkg3bjFXTGJnTkRqTUJQWXRJZ2YtOUIzSmpjeFdDaHZQRnBQdndzdUNrU0d1cmJHUkN2STRXajdSeUtUU1J5alFRcDlWd2drcDBjWGJZajVSOWdLWThFNGkyRkhF?oc=5",
+      "title": "Devin Booker, Miles Bridges combine for 69 points as Suns edge 76ers",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeTNaeDkycXZ5SUtKUktza2JEdWF1WUNhdFlsZ2dFbkwyc1g0eGZ0b1BVYmhPMTZEX3hQckVTQ3RoX0ZGLWJRSnUxYXZOSnRfZnY1NXpCZHVhQk9KUUhnYkg3bjFXTGJnTkRqTUJQWXRJZ2YtOUIzSmpjeFdDaHZQRnBQdndzdUNrU0d1cmJHUkN2STRXajdSeUtUU1J5alFRcDlWd2drcDBjWGJZajVSOWdLWThFNGkyRkhF?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T05:04:19+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiogFBVV95cUxNRi13bnExX1hMOWx0dUxLaF92dXNUMlRiWklZYk9iZF91LTJPQUJuT0dFQUhQWDMwLTZRd2l3MElfV0dzNFNUbWVmTUE1Y2VIdFhVb0t0MXFJcElCLTlxV3lZc0NqcEg1bjczVDVmbmkwM05HaDQxSDFkNGlWdjNmb0F6Q052VWhRLU9nYkdya0pJNXJaTnN3VUNlMG1XUEdPQlE?oc=5",
+      "title": "Confidence returns as Manchester United end year on a high",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRi13bnExX1hMOWx0dUxLaF92dXNUMlRiWklZYk9iZF91LTJPQUJuT0dFQUhQWDMwLTZRd2l3MElfV0dzNFNUbWVmTUE1Y2VIdFhVb0t0MXFJcElCLTlxV3lZc0NqcEg1bjczVDVmbmkwM05HaDQxSDFkNGlWdjNmb0F6Q052VWhRLU9nYkdya0pJNXJaTnN3VUNlMG1XUEdPQlE?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T05:00:31+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMikgFBVV95cUxNX002Z3ptbWpiVmNPSFFOdUJNc2FITUtUSVI4UDlRZ2NIX0FsNU56SmYta3FCckh2MW1fU1pZVHFGY2dadkRBVmg3Y3QtNnlSVUZsWXFURk14Rk5zTGRaUFdrckVVQXBULWdZLW1OcmplclVtZmZzSDNvWTNCXzJMU1dXTGV2N3pNTi1jQ0NWSXJOQQ?oc=5",
+      "title": "4356.ODX - | Stock Price & Latest News",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX002Z3ptbWpiVmNPSFFOdUJNc2FITUtUSVI4UDlRZ2NIX0FsNU56SmYta3FCckh2MW1fU1pZVHFGY2dadkRBVmg3Y3QtNnlSVUZsWXFURk14Rk5zTGRaUFdrckVVQXBULWdZLW1OcmplclVtZmZzSDNvWTNCXzJMU1dXTGV2N3pNTi1jQ0NWSXJOQQ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "business"
+      ],
+      "published": "2026-12-31T04:59:51+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-markets",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3IzTHlzNENHbDFYUy1PYV9iX29kS3hxdXlPQVlBTFMxWGdjWUxjT2haN3RSa01lcW1Ma3hFVGNnYkh4RVA4eDFTeTNSOE1JRG5paHRDeWM2dTQtdXdvU0M5Yzh1Z0xHRmFPVDBzUURfQzN5NHZiTFE5eVNTWHJQVF9NNGMzNDR5YnVDejhuMmgtWEhGMkNrVWdvVE1kZS14dFQtLWZsNzRDZw?oc=5",
+      "title": "Arsenal go six points clear, Man Utd on the rise after second festive win",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3IzTHlzNENHbDFYUy1PYV9iX29kS3hxdXlPQVlBTFMxWGdjWUxjT2haN3RSa01lcW1Ma3hFVGNnYkh4RVA4eDFTeTNSOE1JRG5paHRDeWM2dTQtdXdvU0M5Yzh1Z0xHRmFPVDBzUURfQzN5NHZiTFE5eVNTWHJQVF9NNGMzNDR5YnVDejhuMmgtWEhGMkNrVWdvVE1kZS14dFQtLWZsNzRDZw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "sports"
+      ],
+      "published": "2026-12-31T04:58:07+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
+      "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T04:51:21+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5",
+      "title": "Trump ends Rwanda and South Africa's beneficiary trade status from January 1",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T04:47:55+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+      "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "business"
+      ],
+      "published": "2026-12-31T04:46:04+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+      "title": "Trump signs order to end money transfers to Somalia from US",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "us",
+        "world"
+      ],
+      "published": "2026-12-31T04:40:55+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeF9pdHRsVEVKLTJxdFEtWU1KVlFqWk8yOThNV1hXQVNZbXRvYzJiMGZsMnA0UllUTGtUV2JZNmkwa1FjamVWNXVMejRXRzhBRnhLbzQxOGhxUmM4UWNfOWFpN0U3dXFoMDRjc0FWVUZVR19lZHFTUHBld2JFaTJDZkwxcThjOEZtaGc4VklpUk9OSW9BS2Faal9hOW9hR0lPalM3a2JQdnFKZw?oc=5",
+      "title": "Indian shares pause in last session of 2026, set for first annual loss in 11 years",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeF9pdHRsVEVKLTJxdFEtWU1KVlFqWk8yOThNV1hXQVNZbXRvYzJiMGZsMnA0UllUTGtUV2JZNmkwa1FjamVWNXVMejRXRzhBRnhLbzQxOGhxUmM4UWNfOWFpN0U3dXFoMDRjc0FWVUZVR19lZHFTUHBld2JFaTJDZkwxcThjOEZtaGc4VklpUk9OSW9BS2Faal9hOW9hR0lPalM3a2JQdnFKZw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T04:40:25+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "business"
+      ],
+      "published": "2026-12-31T04:35:12+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5",
+      "title": "US embassy says Americans in Cuba should consider departing the island",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "us",
+        "world"
+      ],
+      "published": "2026-12-31T04:32:35+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ25PNUJDYWV2UmlfeFNQY2k5amFVMnQwN0VuaVl2c3RmbUxER1pveEtCZTI5R3lBdjlUZnFCd2RDQ1BjR2RKRFpMaS1NNUxUZld2TjdOOXkzcFBzMU9RQ3Q4ODM2dmo4clBGcEdZd3ppbGJaVFVyd1Q0SzBtSVNmS1h3ZU1yWEVwTGk4dHhISkg5MzNFV0pTZDNEMExHVktMUEJLQ0RoZlpabjg?oc=5",
+      "title": "Louisville rallies past Virginia Tech in ACC opener",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ25PNUJDYWV2UmlfeFNQY2k5amFVMnQwN0VuaVl2c3RmbUxER1pveEtCZTI5R3lBdjlUZnFCd2RDQ1BjR2RKRFpMaS1NNUxUZld2TjdOOXkzcFBzMU9RQ3Q4ODM2dmo4clBGcEdZd3ppbGJaVFVyd1Q0SzBtSVNmS1h3ZU1yWEVwTGk4dHhISkg5MzNFV0pTZDNEMExHVktMUEJLQ0RoZlpabjg?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T04:15:41+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1Y4YzIwa05nNUVxa3hwZW41NWtadzVwakJibV9qcnB6NWhyWlhZX0xkUlVuQWZScW5hbjBnelhRc2pPNXVmYjltSm5Bb0RIQk1uNmZrdDF6THBGbGUzdFVSdXppNl9pRll4Y0trT1dEa3JuZFlDdnpxcTBXX2hkWXh3cG01b2licUtWdW1CSjY3ZU1wWWg4ZXVpYndoaW9IOGNHX3FfUDM2dWNhLXc?oc=5",
+      "title": "RJ Barrett scores 35 points, Raptors defeat Wizards",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1Y4YzIwa05nNUVxa3hwZW41NWtadzVwakJibV9qcnB6NWhyWlhZX0xkUlVuQWZScW5hbjBnelhRc2pPNXVmYjltSm5Bb0RIQk1uNmZrdDF6THBGbGUzdFVSdXppNl9pRll4Y0trT1dEa3JuZFlDdnpxcTBXX2hkWXh3cG01b2licUtWdW1CSjY3ZU1wWWg4ZXVpYndoaW9IOGNHX3FfUDM2dWNhLXc?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T04:11:22+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "business"
+      ],
+      "published": "2026-12-31T04:06:17+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMilgFBVV95cUxPczI0NFdnbVFmZEl4T19vek5jWTFZendzV0FGTUp6b0d4VnJGVjBxaGVzdzRTTTFfdWlwT1haSEVybm1lLWxPdl9fcnh2bk1zb2pEVktnMG90d21yTFBSdlJQcHN0aDROekhRc1RNd1BPcWNldXJPZi1JZW9xQXJqZEhibDlmTjdQdnNESy1fY2lHMjZYUlE?oc=5",
+      "title": "Evan Bouchard, Oilers cruise past Bruins",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPczI0NFdnbVFmZEl4T19vek5jWTFZendzV0FGTUp6b0d4VnJGVjBxaGVzdzRTTTFfdWlwT1haSEVybm1lLWxPdl9fcnh2bk1zb2pEVktnMG90d21yTFBSdlJQcHN0aDROekhRc1RNd1BPcWNldXJPZi1JZW9xQXJqZEhibDlmTjdQdnNESy1fY2lHMjZYUlE?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T04:05:22+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+      "title": "Al Jazeera says cameraman killed in drone attack on hotel in eastern Sudan",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world"
+      ],
+      "published": "2026-12-31T04:04:45+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+      "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T03:59:28+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMitgFBVV95cUxQUElqSWl2WmZvbG1ZNGxmU2dkQmxfQXBwM3RjMTk3TXFHbVRESFZydzRSTEdNUmRhSzdYcHdZdzZSSEFhc0k4cDdlNlpyUmVjRGJHWVYzNUZQSnZCMzE5SThhRUZFclVNV3ZUQjhlbFlIRG9STVhVclk1cVd1Z29MRjVVY1ppaXotSHdaSkxfUGVhcUo1Ql95T19VQjcxbEFPN1RDY0VFN1BnNkdqRERrXzEyZkNOdw?oc=5",
+      "title": "Jaland Lowe's late 3-pointer lifts Georgetown past Xavier",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUElqSWl2WmZvbG1ZNGxmU2dkQmxfQXBwM3RjMTk3TXFHbVRESFZydzRSTEdNUmRhSzdYcHdZdzZSSEFhc0k4cDdlNlpyUmVjRGJHWVYzNUZQSnZCMzE5SThhRUZFclVNV3ZUQjhlbFlIRG9STVhVclk1cVd1Z29MRjVVY1ppaXotSHdaSkxfUGVhcUo1Ql95T19VQjcxbEFPN1RDY0VFN1BnNkdqRERrXzEyZkNOdw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T03:56:52+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcFU4aVJqNHk4cC1TQnJ4RU85OXhoOGd2OXlvWHpiaE40RUJ3bmtlMEpkQ280MENhWDVnY0w1TVpCTWw4SzdTTFJNb3p2LUhKcGtDamdyQVo3VFc5bFhyS1pEeGN5aXE0S2hMektuWE9wQ29MT2l2ZGtsYU81U1RlWm9sSUhRN0VvZEUwZkNTeFB4dmYyTGVqMWIyWjQ5Zks1ejU0cE0tX0dkUWlEU2M5Y0p6aU5NSG5Md1VhRy1KZXA?oc=5",
+      "title": "Celtics power past Bulls, run win streak to NBA season-best 13 games",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOcFU4aVJqNHk4cC1TQnJ4RU85OXhoOGd2OXlvWHpiaE40RUJ3bmtlMEpkQ280MENhWDVnY0w1TVpCTWw4SzdTTFJNb3p2LUhKcGtDamdyQVo3VFc5bFhyS1pEeGN5aXE0S2hMektuWE9wQ29MT2l2ZGtsYU81U1RlWm9sSUhRN0VvZEUwZkNTeFB4dmYyTGVqMWIyWjQ5Zks1ejU0cE0tX0dkUWlEU2M5Y0p6aU5NSG5Md1VhRy1KZXA?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T03:53:14+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1kxZEU2Y3dhRHB0N0pvOUhITno0dE5ESzBjSHVib1AxRE1tc2NRaWZaUW15c09OLXdJX1RaOXNVUV9DS1hZZkJaQ09LdjdFRHVDaTEzV1ZuSzVVNmZBVU5QcFdKd0RkbHJfYkVHMEs0ZVBqWjdtdGl2R04wTlBReWZ3X2wtMEN3eWl4M1ZFa0tDS0R4akd1WldwVTlHR1ZDbFotcFcySmpXUHFhTU9zd2poZllTZw?oc=5",
+      "title": "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb1kxZEU2Y3dhRHB0N0pvOUhITno0dE5ESzBjSHVib1AxRE1tc2NRaWZaUW15c09OLXdJX1RaOXNVUV9DS1hZZkJaQ09LdjdFRHVDaTEzV1ZuSzVVNmZBVU5QcFdKd0RkbHJfYkVHMEs0ZVBqWjdtdGl2R04wTlBReWZ3X2wtMEN3eWl4M1ZFa0tDS0R4akd1WldwVTlHR1ZDbFotcFcySmpXUHFhTU9zd2poZllTZw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T03:50:22+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "business"
+      ],
+      "published": "2026-12-31T03:49:07+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiugFBVV95cUxNWk16Nlh1a3JMdThWVTZORE81ekxWOFNHZDVzdzViMUR6d29jMHhBQU9kUUgyZ3Z6eTNvaldkZ0E4SHNlNWtVMUVfSFFLV1NIWEk4U3ZiOU54dmt2aE94V1AtdTN1dy1kRHNpX2VJb1duYTgyUDA4aV8xaHVzNkZPbTRxWkdTd1N4d3Y4WXpnOEZ6bzNYTWMzWjBXLUllM1p0M3RQQjhVRjZic1B1Sl91NjBxTXVOZFhkS1E?oc=5",
+      "title": "Wisconsin edges Colorado State, hosts No. 1 Illinois on Saturday",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWk16Nlh1a3JMdThWVTZORE81ekxWOFNHZDVzdzViMUR6d29jMHhBQU9kUUgyZ3Z6eTNvaldkZ0E4SHNlNWtVMUVfSFFLV1NIWEk4U3ZiOU54dmt2aE94V1AtdTN1dy1kRHNpX2VJb1duYTgyUDA4aV8xaHVzNkZPbTRxWkdTd1N4d3Y4WXpnOEZ6bzNYTWMzWjBXLUllM1p0M3RQQjhVRjZic1B1Sl91NjBxTXVOZFhkS1E?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T03:45:00+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
+      "title": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies'",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "business"
+      ],
+      "published": "2026-12-31T03:44:56+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMizAFBVV95cUxQX05WeXVYZTdhTk9Kdm1tTFhhMEVJcXlMWnpHOUVlSHFDempEaDcyX0RCMWhNcnY0TVBWVmNJeC1DVV9sMWdjcWZFbkpMZklBcmpKUWlwU3hNUDJGNXlCT0dMMFVkZ0xYYUg4VGpyUDU1M3RXS09RS0EtLThLdXNLTUxBU1dXR1NNTHNwVG9sRzJ4MFlrRVlVdjRCdlV4Qm5GeUZPOTJvekU1NkVhUVE3Z2stTi13b3N6aEE1c3dhbk9YZWhHSjRIVk1PeWw?oc=5",
+      "title": "China's consumer subsidy boom fades, leaving demand problem unsolved",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX05WeXVYZTdhTk9Kdm1tTFhhMEVJcXlMWnpHOUVlSHFDempEaDcyX0RCMWhNcnY0TVBWVmNJeC1DVV9sMWdjcWZFbkpMZklBcmpKUWlwU3hNUDJGNXlCT0dMMFVkZ0xYYUg4VGpyUDU1M3RXS09RS0EtLThLdXNLTUxBU1dXR1NNTHNwVG9sRzJ4MFlrRVlVdjRCdlV4Qm5GeUZPOTJvekU1NkVhUVE3Z2stTi13b3N6aEE1c3dhbk9YZWhHSjRIVk1PeWw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "business"
+      ],
+      "published": "2026-12-31T03:38:42+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/on-balance-with-leland-vittert/netanyahu-embarrassing-israel-dr-diker-on-the-government-crisis",
+      "title": "Netanyahu ‘embarrassing’ Israel: Dr. Diker on the government crisis",
+      "summary": "Israel's political power struggle is escalating as former Prime Minister Benjamin Netanyahu reportedly refuses to leave the official prime minister's residence, despite Gadi Eisenkot taking power. As Netanyahu disputes his departure, tensions are mounting across Israel, with violent protests, accusations of racist…",
+      "url": "https://www.newsnationnow.com/on-balance-with-leland-vittert/netanyahu-embarrassing-israel-dr-diker-on-the-government-crisis",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "world"
+      ],
+      "published": "2026-12-31T03:30:20+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/6b274b5cdc81d7.20311087.jpg?w=480",
+      "kind": "article",
+      "feed_id": "nn-world"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMitAFBVV95cUxNdjRtUG44UnA5Tm9fYlpRZXBMek10S3JLUUtCdkRLVWFXNm1lQmhLMlhVNlcxVThQT21JTHZOckhsREM5MG1OY0ZTMGlUWnRvb2JxaVczOUlPaTVHVXdmZDRiOW1rMWtiNnNTc3U3Ql84SnJQQmNHNkg3ZWNUTXhKX1pwamdFOFg0OHhmRlhCUzRJbndWSVZ0c1NfYnM5YzRiRWpuc0pXTDNuQ09BdHFPb2VQaXQ?oc=5",
+      "title": "Matthew Tkachuk fires in shootout winner as Panthers overtake Sabres",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdjRtUG44UnA5Tm9fYlpRZXBMek10S3JLUUtCdkRLVWFXNm1lQmhLMlhVNlcxVThQT21JTHZOckhsREM5MG1OY0ZTMGlUWnRvb2JxaVczOUlPaTVHVXdmZDRiOW1rMWtiNnNTc3U3Ql84SnJQQmNHNkg3ZWNUTXhKX1pwamdFOFg0OHhmRlhCUzRJbndWSVZ0c1NfYnM5YzRiRWpuc0pXTDNuQ09BdHFPb2VQaXQ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T03:27:10+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/katie-pavlich-tonight/gop-probes-organ-transplants-wealthy-foreign-nationals",
+      "title": "House GOP probes organ transplants for wealthy foreign nationals",
+      "summary": "More than 100,000 Americans are waiting for life-saving organ transplants, and roughly 13 die each day while awaiting a donor organ. Now, House Republicans are investigating whether donated organs are going to wealthy foreign nationals instead of critically ill Americans. An exclusive Washington Examiner investigation…",
+      "url": "https://www.newsnationnow.com/katie-pavlich-tonight/gop-probes-organ-transplants-wealthy-foreign-nationals",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "politics",
+        "health"
+      ],
+      "published": "2026-12-31T03:25:33+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/01/696825f8db0304.75388463.jpeg?w=900",
+      "kind": "article",
+      "feed_id": "nn-health"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5",
+      "title": "China's factory slump persists in December as demand sags",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T03:24:05+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
+      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world",
+        "latest"
+      ],
+      "published": "2026-12-31T03:18:24+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMixwFBVV95cUxQbVVyakNXQTdPbVhaYWEzdy1pWmtjN0gxMm81R3pURkRWQTBvd3RYNGlkTEVUNnp0QUJJODhqY1p4SVJPSWlNZlphblI1NV9xdnBlZ2tOY3htVUdkOWl4ZUVYR3V1QWtmMnVtcUJkN2pWU0JUQXNGankzbzJkYnhhWkVNZDctZzdQYjRmak1kUVVYOV9Va0pQMVlqbUtNS2lyX1ZPVTlYSGtQWU5VZEx1OWktd2Jmd3NhX0d0bksyNmNhMldFZkM0?oc=5",
+      "title": "No. 6 Duke wins 9th straight, opens ACC play breezing past Georgia Tech",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbVVyakNXQTdPbVhaYWEzdy1pWmtjN0gxMm81R3pURkRWQTBvd3RYNGlkTEVUNnp0QUJJODhqY1p4SVJPSWlNZlphblI1NV9xdnBlZ2tOY3htVUdkOWl4ZUVYR3V1QWtmMnVtcUJkN2pWU0JUQXNGankzbzJkYnhhWkVNZDctZzdQYjRmak1kUVVYOV9Va0pQMVlqbUtNS2lyX1ZPVTlYSGtQWU5VZEx1OWktd2Jmd3NhX0d0bksyNmNhMldFZkM0?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T03:14:46+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWdZUGZZRTdLejVmUHpNYW5Rd01vUDV4dGFCZXFraEhFQ1lFT3RzZXRHUy1ERmlpME1xV3A3X2JMRGhmb0UxTDNicjNNTlhOaTJxWnU0RzhVZTZCTjV6dkgxaVRfSE5YQ09mUWJVSnZpbUcyLUhINktmaUd6Tm5taWZPVEpsb3RrZWJWaDhqT2pHNWQ1ZUE1YXNhLUwxcWp3bWVUTk91bFFzcV9lWDZVOVJEd2thaGdIQTJR?oc=5",
+      "title": "Earthquake of magnitude 6.1 strikes south of Indonesia's Java, GFZ says",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVWdZUGZZRTdLejVmUHpNYW5Rd01vUDV4dGFCZXFraEhFQ1lFT3RzZXRHUy1ERmlpME1xV3A3X2JMRGhmb0UxTDNicjNNTlhOaTJxWnU0RzhVZTZCTjV6dkgxaVRfSE5YQ09mUWJVSnZpbUcyLUhINktmaUd6Tm5taWZPVEpsb3RrZWJWaDhqT2pHNWQ1ZUE1YXNhLUwxcWp3bWVUTk91bFFzcV9lWDZVOVJEd2thaGdIQTJR?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "latest",
+        "business"
+      ],
+      "published": "2026-12-31T03:12:48+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-business",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMirwFBVV95cUxOUFlFb013QnQ5Z3JZaVVaUm5wd1duOUVKaWI5WjlNRVl3ZnIyOUw0UmIyaGNoMUNCa3V4WFdPQU03NGhuSlRUWFVNaXd4M0g0TVp0Um5CMUtoSE81MHlMRTAwaHljazhIRDlYWDJKQnBMZHNrUGl4UUoyNVBFNjF2emE0VnNUaGFRZUdhZ0xFNFU2ZW5NZERwZ1dNYkwwN1ZWMWRtWmhZTVNNeTI1SUtn?oc=5",
+      "title": "Jalen Duren, Pistons hand Pelicans 9th straight loss",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUFlFb013QnQ5Z3JZaVVaUm5wd1duOUVKaWI5WjlNRVl3ZnIyOUw0UmIyaGNoMUNCa3V4WFdPQU03NGhuSlRUWFVNaXd4M0g0TVp0Um5CMUtoSE81MHlMRTAwaHljazhIRDlYWDJKQnBMZHNrUGl4UUoyNVBFNjF2emE0VnNUaGFRZUdhZ0xFNFU2ZW5NZERwZ1dNYkwwN1ZWMWRtWmhZTVNNeTI1SUtn?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "sports"
+      ],
+      "published": "2026-12-31T02:57:17+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-sports",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMickFVX3lxTE1fSllFM1ZrZzczSU9QUXViTW1nb2d0TGVyQUJHbVdLeEh5UjJHeU9OZnlVbkRlNnJndEZEcVNNZFZvS01GTDBQLVdaOWFsS3BGUTBhR1h5UG80U0Z1azJkSEd0c3A1WmFRV2NBQVpCaFFZdw?oc=5",
+      "title": "Sands China Ltd (599A.D) | Stock Price & Latest News",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fSllFM1ZrZzczSU9QUXViTW1nb2d0TGVyQUJHbVdLeEh5UjJHeU9OZnlVbkRlNnJndEZEcVNNZFZvS01GTDBQLVdaOWFsS3BGUTBhR1h5UG80U0Z1azJkSEd0c3A1WmFRV2NBQVpCaFFZdw?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "business"
+      ],
+      "published": "2026-12-31T02:38:01+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-markets",
+      "via": "google-news"
+    },
+    {
+      "id": "reuters:https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+      "title": "Yemen's Houthis threaten Riyadh commercial tower as Saudi Arabia intercepts missile",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+      "source": "Reuters",
+      "source_id": "reuters",
+      "sections": [
+        "world",
+        "latest"
+      ],
+      "published": "2026-12-31T02:36:49+00:00",
+      "published_precision": "minute",
+      "thumbnail": null,
+      "kind": "article",
+      "feed_id": "reuters-world",
+      "via": "google-news"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/space/ufo/ufo-uap-disclosure-2026-review-luis-elizondo",
+      "title": "UFO expert predicts 'crazy ride' in 2027",
+      "summary": "The growing push for greater transparency has led Elizondo to describe 2026 as a landmark year for the UAP disclosure movement.",
+      "url": "https://www.newsnationnow.com/space/ufo/ufo-uap-disclosure-2026-review-luis-elizondo",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "latest",
+        "us",
+        "politics"
+      ],
+      "published": "2026-12-31T02:00:07+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/snapshot-2026-12-30T200614.255.jpg?w=900",
+      "kind": "article",
+      "feed_id": "nn-politics"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+      "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+      "summary": "Treasury Secretary Scott Bessent posted video of Iranian travelers clashing at a Thai airport, saying the U.S. stranded IRGC members and families.",
+      "url": "https://www.foxnews.com/world/treasury-secretary-scott-bessent-us-worked-thailand-strand-irgc-linked-travelers",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T01:25:10-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bessent-phuket-airport-irgc-travelers-stranded.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-world"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/deals/amazon-winter-jacket-deals",
+      "title": "Beat the winter chill with these popular $50 ski jackets from Amazon",
+      "summary": "These ski jackets are now nearly 30% and 40% off for the men's and women's jackets, respectively. The jackets are waterproof, lightweight and cozy.",
+      "url": "https://www.foxnews.com/deals/amazon-winter-jacket-deals",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-31T00:50:46-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/womens-ski-coat.png?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
+    },
     {
       "id": "yt:3Ij__ZbbHQs",
       "title": "The Reason Why America Polices The World",
@@ -21,330 +1190,6 @@
       "video_id": "3Ij__ZbbHQs"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkE2T0VUb2did2FuVWFsQmhLWjZ4OUtVVm1sRUlneW1uV2N6aE1mZDBSU2t3VVJLRGRidnI1X015V2VDSWpFWUpZTE5qRE9PTnM3ZWxQQU1BNVIxM1VoTGpIVHJmb19ITVV6dmp6d3F2dml5ZmlmV0R3MzN1TTZEVE93eHFEbmZUY0xSVmFRckY3S0hBb0NSVEtadWlfMnZYRzhSTlR1YndIaHlt?oc=5",
-      "title": "Avalanche, Mammoth players excited for Winter Classic matchup",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkE2T0VUb2did2FuVWFsQmhLWjZ4OUtVVm1sRUlneW1uV2N6aE1mZDBSU2t3VVJLRGRidnI1X015V2VDSWpFWUpZTE5qRE9PTnM3ZWxQQU1BNVIxM1VoTGpIVHJmb19ITVV6dmp6d3F2dml5ZmlmV0R3MzN1TTZEVE93eHFEbmZUY0xSVmFRckY3S0hBb0NSVEtadWlfMnZYRzhSTlR1YndIaHlt?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-31T00:37:20+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-31T00:36:08+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1BQbmxROFl5TGdOcndjdndxaWdGSWpVaFB2TkZSczc2LWFsYVRCbmNHZFVBQ0JEc3JGRDd5ajE5LWt3LTNCeHpzZWlwMUhfcXlheE5NZk1ESE96cmJlem10dlN3TEM1LU10WV9hMjFYWm8zV2thQjBCSm5CQmlqazR5Z2pxdWpIUDZwZnJBVk4zdjZFLWd0TW9zWkVZUy1B?oc=5",
-      "title": "From ballroom to ice, Glenn readies for shot at fourth straight US title",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1BQbmxROFl5TGdOcndjdndxaWdGSWpVaFB2TkZSczc2LWFsYVRCbmNHZFVBQ0JEc3JGRDd5ajE5LWt3LTNCeHpzZWlwMUhfcXlheE5NZk1ESE96cmJlem10dlN3TEM1LU10WV9hMjFYWm8zV2thQjBCSm5CQmlqazR5Z2pxdWpIUDZwZnJBVk4zdjZFLWd0TW9zWkVZUy1B?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-31T00:30:17+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFNvLXNaQkNxdTZRbkpQNkVZMlZ1OG1Od0FKTGtZbUJGX2ZZWVB5QVdfTHdtR3ROMXN1REpmZ2loaUEwV2xMVFRLTUJ3NWFzOVE5TVl3MmM0eWR3TktORHlYMDZBZjJacTNUcTRza0ZjdGI5UnJKM2dNWEE1dnRZUmpXVDNaeTNkX2FFT3g3OUNzQk95eUh6S1psdFlZS2xjU1FxalBzOWktUjEyMkVITW9PSjkyLXExdGkyVDhWc1R6TnRMc2xJYWYwUHJJOWNQ?oc=5",
-      "title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFNvLXNaQkNxdTZRbkpQNkVZMlZ1OG1Od0FKTGtZbUJGX2ZZWVB5QVdfTHdtR3ROMXN1REpmZ2loaUEwV2xMVFRLTUJ3NWFzOVE5TVl3MmM0eWR3TktORHlYMDZBZjJacTNUcTRza0ZjdGI5UnJKM2dNWEE1dnRZUmpXVDNaeTNkX2FFT3g3OUNzQk95eUh6S1psdFlZS2xjU1FxalBzOWktUjEyMkVITW9PSjkyLXExdGkyVDhWc1R6TnRMc2xJYWYwUHJJOWNQ?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "business"
-      ],
-      "published": "2026-12-31T00:27:09+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMisAFBVV95cUxPQklnWTV2SlhqQTNsMDJYRm5SNWtkdHlYMEhiOWpHVlZMQzZabnJzUGZLb3AwZ01lZkh3dGFsazdVUHpTTm5YSHcxZ3RuUWp5QW5zcHAzd1B1OS1PYWpjR0Jqcm1wbUYzay1FRktrdld1M193NXRtRVFodmZlSDNDcnp3T2g3Y2RoWTBSMk9tV2M1MlY2UmoybFNQNUFwd1Q3RFRnMl9QWFRLUHlya3Bkdw?oc=5",
-      "title": "Tournament of Roses Parade in Pasadena, California, canceled for New Year's Day",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQklnWTV2SlhqQTNsMDJYRm5SNWtkdHlYMEhiOWpHVlZMQzZabnJzUGZLb3AwZ01lZkh3dGFsazdVUHpTTm5YSHcxZ3RuUWp5QW5zcHAzd1B1OS1PYWpjR0Jqcm1wbUYzay1FRktrdld1M193NXRtRVFodmZlSDNDcnp3T2g3Y2RoWTBSMk9tV2M1MlY2UmoybFNQNUFwd1Q3RFRnMl9QWFRLUHlya3Bkdw?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "us",
-        "world"
-      ],
-      "published": "2026-12-31T00:26:00+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMisAFBVV95cUxPSXJKdFhxd3E2a2E1QTBJMTZmc2RlamFuX1B4SDI4LW1Ud1pHSTY1S0V2eTVfVzZKZWllOTNQMURjdThLNkNjZW5DRWd0dDI4VDJoTGU1S3BIUWwyMVNBVzFUazc2djZjbWlNdXhEOE5qSkdFWk10bjBMeXdZS25SYk5jSXRPem5MM085VTdKcDlmclE3R3gxdXpnMHRobDV4WUN4ZzdWOWRlYzBLQnpZZA?oc=5",
-      "title": "NFL fines Cowboys WR George Pickens $100K for violating media policy",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSXJKdFhxd3E2a2E1QTBJMTZmc2RlamFuX1B4SDI4LW1Ud1pHSTY1S0V2eTVfVzZKZWllOTNQMURjdThLNkNjZW5DRWd0dDI4VDJoTGU1S3BIUWwyMVNBVzFUazc2djZjbWlNdXhEOE5qSkdFWk10bjBMeXdZS25SYk5jSXRPem5MM085VTdKcDlmclE3R3gxdXpnMHRobDV4WUN4ZzdWOWRlYzBLQnpZZA?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-31T00:21:43+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
-      "title": "Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbVFKNUdkLV9Day14UEMwWDZ4cXFoYVhXRmdDaElkaFJqSnJDcjlod3B1cENWT3Z2S2ZKT2c3YlVFd015SkVGV0EwemNHV0dkMDdOblF4YlViT2NRd2EwY0pqX2Z6WlpqbUpLVTJJYkJ3UjlMdEZ3WWw4dG1OM2FXSlN6YWlqNVFLbUZDVk5vMEVxbzZEWU5kbXJfd2NTaktVZDdKdHFCLTlwMGJHcG1kQUdPd1pxN3NERnVQQXBEMklzVGRPdElmbWd6eGg?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "business"
-      ],
-      "published": "2026-12-31T00:20:00+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
-      "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNDZ4SUZuNVJpdktKR3BHbEFOc3Y4dWFMeGJ4cFFKWVp3dWpVbGdGdlEyenpKSkZleTFMcDBCdWY3REtqNXByMjg4MF9CalAxejYxZUVaV1d2cXQzaVFSeDBFYzJZMy1rc2hhZmNtWDR3bFRkVDduMm11Tmx5TUR1UUpxTGw0SVFfbGJOMnoxb1o1X0FCUGUyZV9KMU8wTWVUbzY3Nm9yRkFveFo1NG5VOEV1LVRvd0VKR2c?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-31T00:18:02+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXhUZksyUWR2RUUzeS0yaG9ydUctakRvOE9OQjhkYnJSOW1qcGJnN09TdU1vZ2lHQlAyNEhxZzA4RmE1SWZnSXphRjhrQUFTZFFsYnV1ZHd0enJBUFJMdUYtS1RqNW1wZ2hVWjFGaDlhektJbmlyUXBRZWh6TmZMNG9YS0FnYkliUFk2TmFKaGtGbkwtN1hfWTVFdVk0YkVC?oc=5",
-      "title": "Pierre-Luc Dubois, Capitals rally to beat Islanders",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXhUZksyUWR2RUUzeS0yaG9ydUctakRvOE9OQjhkYnJSOW1qcGJnN09TdU1vZ2lHQlAyNEhxZzA4RmE1SWZnSXphRjhrQUFTZFFsYnV1ZHd0enJBUFJMdUYtS1RqNW1wZ2hVWjFGaDlhektJbmlyUXBRZWh6TmZMNG9YS0FnYkliUFk2TmFKaGtGbkwtN1hfWTVFdVk0YkVC?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-31T00:13:24+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk1uZmVVWjFYYVBiWGdfajROTjQxNTV1dGVZdFZpay1kYmctTXJKaHdrTVVoejdlODNJYV9GTTFqMGlMVkVmRHY0U1VEMWltRzBHdlpfNTNyU3lNSnFOekxJN2d6N0h3WjlqRUxtN2laMmloaXZYREhaZklhNy05ZVBPclhZRzQ1WmhaSktjdVZzbzhYNk42X090RQ?oc=5",
-      "title": "Colts place starting LT Bernhard Raimann (hip) on IR",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk1uZmVVWjFYYVBiWGdfajROTjQxNTV1dGVZdFZpay1kYmctTXJKaHdrTVVoejdlODNJYV9GTTFqMGlMVkVmRHY0U1VEMWltRzBHdlpfNTNyU3lNSnFOekxJN2d6N0h3WjlqRUxtN2laMmloaXZYREhaZklhNy05ZVBPclhZRzQ1WmhaSktjdVZzbzhYNk42X090RQ?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-31T00:09:43+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-      "title": "Stocks drop as AI uncertainty mounts",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-31T00:03:00+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-latest",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2FfRzVHTUJ6Ui1NaUZJOTNEclI0Zno1dExzR1lXcXhUVlBiUENyM1VRTzRYaFhMXzZFZlVaZkNUTnotMG9LbGVSRXU5MWJrcy1zZW94dHMtQm56bzgwRTlxVkFQWUdFbEhheS1sUjNrSzQ3OHowNmczcXBpbUdTOFdhZldqYkw0UE1CZlk5a3V0Ymo1Z1JtSWUwZm8yV1RCVnlHRmNGWWNhTkJBdWk2WGZiNA?oc=5",
-      "title": "Blues, Golden Knights ring out 2026 with New Year’s Eve matinee",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2FfRzVHTUJ6Ui1NaUZJOTNEclI0Zno1dExzR1lXcXhUVlBiUENyM1VRTzRYaFhMXzZFZlVaZkNUTnotMG9LbGVSRXU5MWJrcy1zZW94dHMtQm56bzgwRTlxVkFQWUdFbEhheS1sUjNrSzQ3OHowNmczcXBpbUdTOFdhZldqYkw0UE1CZlk5a3V0Ymo1Z1JtSWUwZm8yV1RCVnlHRmNGWWNhTkJBdWk2WGZiNA?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T23:39:04+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0pMR1ZqRFFZVUY3TVREQ19wMU9ldEU1a25UWEM5dGU4OC1mVlhVLV9IRDExR2ZTYmpTVUp4LW1jVElJTkZYRDAwZjFyY2pmT2dHOTA4b0ljb1VIcmJQa2dsSG5FaVBVZTFTMVFCWXplOXZsTHM0US1lcElqak9ZRXlSOWVjWVhPS2JxMEFvYmt0WU5UMFlmVHdWc05KUVlVenpaQUNPQ1hkOXJZNnNWbVlzUQ?oc=5",
-      "title": "No clean sheet again, but Arsenal keeper Raya has hand in winner at Fulham",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV0pMR1ZqRFFZVUY3TVREQ19wMU9ldEU1a25UWEM5dGU4OC1mVlhVLV9IRDExR2ZTYmpTVUp4LW1jVElJTkZYRDAwZjFyY2pmT2dHOTA4b0ljb1VIcmJQa2dsSG5FaVBVZTFTMVFCWXplOXZsTHM0US1lcElqak9ZRXlSOWVjWVhPS2JxMEFvYmt0WU5UMFlmVHdWc05KUVlVenpaQUNPQ1hkOXJZNnNWbVlzUQ?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T23:35:43+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMixwFBVV95cUxOaXRROEJfb19ocTJpd2dOdlRId2pJdjl4NjRnOG9RQlY4dmJmWV9nZ1FSWlNrMWtyT0IxQ0x5ekxIXy1kS3RGckUtTE5wT1dFQXhZQVNNXzlPWk00X0drb0VFNkVkX3ZQMmdtS1pDWXlSbzRmYkRLdG1tMlNZYS0wOEZzTFBMRkpfWm9VcTQta2ZTWVRDbmJoUDFqNlAyaUZrdm1wRUUzS2QzUGdOcUxrbmNBWkNOWWotTzlHenB1ckh4Zi1DS013?oc=5",
-      "title": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaXRROEJfb19ocTJpd2dOdlRId2pJdjl4NjRnOG9RQlY4dmJmWV9nZ1FSWlNrMWtyT0IxQ0x5ekxIXy1kS3RGckUtTE5wT1dFQXhZQVNNXzlPWk00X0drb0VFNkVkX3ZQMmdtS1pDWXlSbzRmYkRLdG1tMlNZYS0wOEZzTFBMRkpfWm9VcTQta2ZTWVRDbmJoUDFqNlAyaUZrdm1wRUUzS2QzUGdOcUxrbmNBWkNOWWotTzlHenB1ckh4Zi1DS013?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-30T23:33:55+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiogFBVV95cUxNRi13bnExX1hMOWx0dUxLaF92dXNUMlRiWklZYk9iZF91LTJPQUJuT0dFQUhQWDMwLTZRd2l3MElfV0dzNFNUbWVmTUE1Y2VIdFhVb0t0MXFJcElCLTlxV3lZc0NqcEg1bjczVDVmbmkwM05HaDQxSDFkNGlWdjNmb0F6Q052VWhRLU9nYkdya0pJNXJaTnN3VUNlMG1XUEdPQlE?oc=5",
-      "title": "Confidence returns as Manchester United end year on a high",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRi13bnExX1hMOWx0dUxLaF92dXNUMlRiWklZYk9iZF91LTJPQUJuT0dFQUhQWDMwLTZRd2l3MElfV0dzNFNUbWVmTUE1Y2VIdFhVb0t0MXFJcElCLTlxV3lZc0NqcEg1bjczVDVmbmkwM05HaDQxSDFkNGlWdjNmb0F6Q052VWhRLU9nYkdya0pJNXJaTnN3VUNlMG1XUEdPQlE?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T23:33:45+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhiYWV2VWNKcDZmRkZDQjgxWm9VY1ZxZzBELTBkaVk1ZFVNR1JUQUlDejFUTXVqRUlUSFhGSHVfZGNZN0hUb1U0dGZ6cnZlWHUxSWpVNlZlTXhOcWtjQ194My1wRXFlZWwtTGx3YmRpRFNSYU4tSkhnbzBxRnZrTTM2VmhqcGI2Zm5qaWFHSjdUUTJZMXkxS0hDTHM1dDZES01hQUdpcWlFNDZNWFhHUkc1Qmp2cm8?oc=5",
-      "title": "Panama sentences ex-president Martinelli to 10 years in prison for Odebrecht case",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZXhiYWV2VWNKcDZmRkZDQjgxWm9VY1ZxZzBELTBkaVk1ZFVNR1JUQUlDejFUTXVqRUlUSFhGSHVfZGNZN0hUb1U0dGZ6cnZlWHUxSWpVNlZlTXhOcWtjQ194My1wRXFlZWwtTGx3YmRpRFNSYU4tSkhnbzBxRnZrTTM2VmhqcGI2Zm5qaWFHSjdUUTJZMXkxS0hDTHM1dDZES01hQUdpcWlFNDZNWFhHUkc1Qmp2cm8?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-30T23:33:12+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
-      "title": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-30T23:32:56+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMivwFBVV95cUxQUzd5U2RMWEN5VWdjRjk5VDNNR1VBZ19EQ1dqUl9jVmtmcjRUdnlmQjBPNmZFZmRBVDY1QnhreWpwdEJ6bnF6ZGdrVE9sUVI1WDZKNGNuS2pVUkQ2VjYwODBsb1dfMURjVVU5bW9LVW9XSVBGUXFoX2xGYlFkUnJrbW5mNHZfTFRRc0llSDN3WVVJLTJ1NTJnZUZCUS1EQlc5REJTd0RUMnlScHVjQjl1X01NTE9ETlpNZEtGRFlIYw?oc=5",
-      "title": "DePaul overcomes slow start to knock off Seton Hall in Big East clash",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUzd5U2RMWEN5VWdjRjk5VDNNR1VBZ19EQ1dqUl9jVmtmcjRUdnlmQjBPNmZFZmRBVDY1QnhreWpwdEJ6bnF6ZGdrVE9sUVI1WDZKNGNuS2pVUkQ2VjYwODBsb1dfMURjVVU5bW9LVW9XSVBGUXFoX2xGYlFkUnJrbW5mNHZfTFRRc0llSDN3WVVJLTJ1NTJnZUZCUS1EQlc5REJTd0RUMnlScHVjQjl1X01NTE9ETlpNZEtGRFlIYw?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T23:32:00+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMipgFBVV95cUxPME8xcjVwMFdkVlM0VEpMRGVIdnJkMFV5c3JkYnR3ZmJnSkZ3aUtDVmFkVEh3cU5vYmVMN3VOYlhEamp6dTVfWklwVDVVS3ZFaV95YV9fMGVqU3NSRkUzaGtfaEJTcEtKbGJSQUJoOXZ5aHlDaFBoWGtQeWJ2ZUhzZXJ6aEh1eDNKWXFRRGlmMEdFVGh2Ynpia3g3QmFrQzlCNzhuLURR?oc=5",
-      "title": "Ohio State keeps Oregon winless in Big Ten play",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPME8xcjVwMFdkVlM0VEpMRGVIdnJkMFV5c3JkYnR3ZmJnSkZ3aUtDVmFkVEh3cU5vYmVMN3VOYlhEamp6dTVfWklwVDVVS3ZFaV95YV9fMGVqU3NSRkUzaGtfaEJTcEtKbGJSQUJoOXZ5aHlDaFBoWGtQeWJ2ZUhzZXJ6aEh1eDNKWXFRRGlmMEdFVGh2Ynpia3g3QmFrQzlCNzhuLURR?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T23:29:43+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/us-news/strange/cushioning-dating-trend-keep-romantic-backups",
       "title": "'Cushioning' dating trend: Singles keep romantic backups on standby",
       "summary": "'Cushioning' is the dating trend of keeping romantic backups on standby — but it can come at the cost of trust.",
@@ -361,264 +1206,37 @@
       "feed_id": "nn-health"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmh0RTVPN2N6VF95Rm55SlJkX09fd2dDZllrV3RUZlVheDJQSVB5QlZHMzkteFBrNkxBd21jX0M3RXZzNlBJT0tNV2lwTEFJQ0pNRGtqZWZHMEtHSUlTdVl1UXFkVDRrUGFSUjB2a0YwVGhJcHFxT0F6WDNYRzBibndkRWlLa0tJRWJGZmMwRlIxOXRmUmhKaHpGZmJZM2MxRVlTRFV6VWVsd25IYzI4NmRVbi0wM3FMb3FDMnU4NzBjeG5u?oc=5",
-      "title": "Australia's Woolworths says recent cyberattacks hit sales by $647 million",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmh0RTVPN2N6VF95Rm55SlJkX09fd2dDZllrV3RUZlVheDJQSVB5QlZHMzkteFBrNkxBd21jX0M3RXZzNlBJT0tNV2lwTEFJQ0pNRGtqZWZHMEtHSUlTdVl1UXFkVDRrUGFSUjB2a0YwVGhJcHFxT0F6WDNYRzBibndkRWlLa0tJRWJGZmMwRlIxOXRmUmhKaHpGZmJZM2MxRVlTRFV6VWVsd25IYzI4NmRVbi0wM3FMb3FDMnU4NzBjeG5u?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-30T23:20:13+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-      "title": "New York increases Times Square New Year's Eve security amid overseas conflicts",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQM1U0VXU3U2pqTXdpRWVsQjZ1NjlEWkx1OVRrcDhOeExIaEJOa3RvdW91eEY0dl9CNlZReE9rMjdOZzdoWUs4X1RiTUR3dnlVQ21wbW4tckZOVG9QUGZzX2FaYmZNTWktcEdfV3BOQThXdUU3SkItejViMy0wYzJFMnJoNG1oRHF3UHVpOUhxUTdyN0hKWGQ3RDV1czJNLVFJc3hFak9OZWZmaW9tUTJrckExSTAybjlwY3RTXzZBc0ljSm1mWXkxOA?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-30T23:19:45+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiowFBVV95cUxNTzRGUXlUOWZrV09IV3ExbmdyRlZHMGR4OW1Hb2RLdVdwVkVfZXoycWkzTFl2bkp5SEZndG4zQ2xCc2JndHhOTGNtYXRYdmlpeWtmaUZSTXJ4NmdQeFBlUFpLdmt1T3VQVWRqUFJjMktMbWhCTzlmbV9iRnd2cndnQ3FLTWE1N1IzQzM1NENTOEpwWEtrTWQzLVJmR2ppaVFMX1ZB?oc=5",
-      "title": "Rampant Liverpool roar back to thrash 10-man Villa 5-2",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTzRGUXlUOWZrV09IV3ExbmdyRlZHMGR4OW1Hb2RLdVdwVkVfZXoycWkzTFl2bkp5SEZndG4zQ2xCc2JndHhOTGNtYXRYdmlpeWtmaUZSTXJ4NmdQeFBlUFpLdmt1T3VQVWRqUFJjMktMbWhCTzlmbV9iRnd2cndnQ3FLTWE1N1IzQzM1NENTOEpwWEtrTWQzLVJmR2ppaVFMX1ZB?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T23:15:43+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFRQX1liUFlnWDVlLVdkbWN1U1dNaFN3bUpnTzk0ZGNOSkhyX0I4c3RBMnBBSlZrM0g5Q05uMTlBcE00ZzZRRlE1NEZmY0wwTmg4c2ZBRzU1d0tJdEZEUmRvOTFwMmEwVno5cnc5LTh3SGVWVFY4SC1aVkhKOUhMZzB5Q2NOQm9QanN2TTZsei16Y0VLSmctU2t1Mng5QkNFbkdNX1FUMTU0cG5qOFFLVV9GRTBfX0JRNXE0?oc=5",
-      "title": "Report: Damon Jones eyed taking Chauncey Billups’ alleged role in poker scam",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFRQX1liUFlnWDVlLVdkbWN1U1dNaFN3bUpnTzk0ZGNOSkhyX0I4c3RBMnBBSlZrM0g5Q05uMTlBcE00ZzZRRlE1NEZmY0wwTmg4c2ZBRzU1d0tJdEZEUmRvOTFwMmEwVno5cnc5LTh3SGVWVFY4SC1aVkhKOUhMZzB5Q2NOQm9QanN2TTZsei16Y0VLSmctU2t1Mng5QkNFbkdNX1FUMTU0cG5qOFFLVV9GRTBfX0JRNXE0?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T23:09:19+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2wyM0haY2tsekdnN0pTZUVMT3M2R0xyTmVWSUhQTEJzN2ZJVHNjX1k2NkZMMDdxZWQxdlgwWWJfUU9lWDhKVURpeDdxX3RYWWllTG5DLXRPcVdDblFZdWVJek9ISEl1VksyUnBFa2liQ1M0RFZRZHpfQmtENWtmUnlKbU1zb2FBSjNBa3NpTklKMVloTDhFUWFkbFFQTEFGUmlLaA?oc=5",
-      "title": "Saints place QB Tyler Shough (shoulder) on season-ending IR",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2wyM0haY2tsekdnN0pTZUVMT3M2R0xyTmVWSUhQTEJzN2ZJVHNjX1k2NkZMMDdxZWQxdlgwWWJfUU9lWDhKVURpeDdxX3RYWWllTG5DLXRPcVdDblFZdWVJek9ISEl1VksyUnBFa2liQ1M0RFZRZHpfQmtENWtmUnlKbU1zb2FBSjNBa3NpTklKMVloTDhFUWFkbFFQTEFGUmlLaA?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T23:07:56+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiogFBVV95cUxOLXNSMkN0a1BoQ0NZWmhtUjZncjRscjJURnZCdVhJdUVxbHE3V3B3Z25HQVlyQlNlZWYtblpRTzFlamlxTE5ILVhtMmRnajl5akxXVmhNdU5vWTBYc0JXUEhCeFBfNW5YZnEwOTJWbkFzd1lya3VqMVdJYU9laWdxUWVZd3VhdlpnbG9NdUFzSWNRb2dSNDd3MEJBLUlKaF9BcXc?oc=5",
-      "title": "Merz urges Germans in New Year message to have confidence in future",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLXNSMkN0a1BoQ0NZWmhtUjZncjRscjJURnZCdVhJdUVxbHE3V3B3Z25HQVlyQlNlZWYtblpRTzFlamlxTE5ILVhtMmRnajl5akxXVmhNdU5vWTBYc0JXUEhCeFBfNW5YZnEwOTJWbkFzd1lya3VqMVdJYU9laWdxUWVZd3VhdlpnbG9NdUFzSWNRb2dSNDd3MEJBLUlKaF9BcXc?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-30T23:06:18+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3IzTHlzNENHbDFYUy1PYV9iX29kS3hxdXlPQVlBTFMxWGdjWUxjT2haN3RSa01lcW1Ma3hFVGNnYkh4RVA4eDFTeTNSOE1JRG5paHRDeWM2dTQtdXdvU0M5Yzh1Z0xHRmFPVDBzUURfQzN5NHZiTFE5eVNTWHJQVF9NNGMzNDR5YnVDejhuMmgtWEhGMkNrVWdvVE1kZS14dFQtLWZsNzRDZw?oc=5",
-      "title": "Arsenal win to go six points clear, Man Utd on the rise after second festive win",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3IzTHlzNENHbDFYUy1PYV9iX29kS3hxdXlPQVlBTFMxWGdjWUxjT2haN3RSa01lcW1Ma3hFVGNnYkh4RVA4eDFTeTNSOE1JRG5paHRDeWM2dTQtdXdvU0M5Yzh1Z0xHRmFPVDBzUURfQzN5NHZiTFE5eVNTWHJQVF9NNGMzNDR5YnVDejhuMmgtWEhGMkNrVWdvVE1kZS14dFQtLWZsNzRDZw?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "latest",
-        "sports"
-      ],
-      "published": "2026-12-30T22:59:44+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
-      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "latest",
-        "business"
-      ],
-      "published": "2026-12-30T22:47:15+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMipwFBVV95cUxPUG44RHlDZXZNTW5UbjloaVhLZmkyQThielZzQ0hfbzQ0cjJsd1VqaTNyNnVoYXVOYzVBWVQweElEbzRrLWRWMEViMUJYcDhUZTMtdFd2TVFOYjcxUTltbU5DbVQ1c3VYdWhjakJkb0liSk1CSG9aVDFNLWxHcVBWUVVIOXk0TzY3WFg0WmxQZjN1ejllWVVoWnlIVEJJZW40a1NDQTFlOA?oc=5",
-      "title": "Wallace and Gromit creator and F1 champion star in UK New Year honours",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUG44RHlDZXZNTW5UbjloaVhLZmkyQThielZzQ0hfbzQ0cjJsd1VqaTNyNnVoYXVOYzVBWVQweElEbzRrLWRWMEViMUJYcDhUZTMtdFd2TVFOYjcxUTltbU5DbVQ1c3VYdWhjakJkb0liSk1CSG9aVDFNLWxHcVBWUVVIOXk0TzY3WFg0WmxQZjN1ejllWVVoWnlIVEJJZW40a1NDQTFlOA?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-30T22:39:10+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
-      "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/outkick-sports/utah-keeps-undefeated-season-alive-routs-miami-fiesta-bowl-reach-cfp-semifinals",
+      "title": "Utah keeps undefeated season alive, routs Miami in Fiesta Bowl to reach CFP semifinals",
+      "summary": "Wayshawn Parker's 85-yard touchdown run flipped the Vrbo Fiesta Bowl, as Utah scored four straight second-half touchdowns to stay undefeated at 14-0.",
+      "url": "https://www.foxnews.com/outkick-sports/utah-keeps-undefeated-season-alive-routs-miami-fiesta-bowl-reach-cfp-semifinals",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
         "latest"
       ],
-      "published": "2026-12-30T22:37:44+00:00",
+      "published": "2026-12-30T23:26:19-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/devon-dampier-utah-utes-fiesta-bowl-scaled.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-latest",
-      "via": "google-news"
+      "feed_id": "fox-news-latest"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMizwFBVV95cUxQaEVZZVMybUUxekJWd2dZZ2g0ZU9fT1J5SUp6QjV1eS1QQUEySmNDZXcwOGE0MWVoYmpXQlB3aFRmWVBqWGVPdWtwaVlIeW1XMmJRM254Wi1BMUlVVlZ3NE1XSWRCYktCU0FXdjRwSUQ2dzBhRXJOOXpPaXMwTUJQWFJHb3ZrNWxHQ0h2Y1pqcjl3SzVfUDFZWW5lV21Vd21WUi1mU0dMcXpNNGVyWmNIV3ZyNzkydTRSalpSX1h5cTVCZ2I2VkxhZlNsLXowdmc?oc=5",
-      "title": "Anglo American to provide $100 million relief funding after Chile mine discharges",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaEVZZVMybUUxekJWd2dZZ2g0ZU9fT1J5SUp6QjV1eS1QQUEySmNDZXcwOGE0MWVoYmpXQlB3aFRmWVBqWGVPdWtwaVlIeW1XMmJRM254Wi1BMUlVVlZ3NE1XSWRCYktCU0FXdjRwSUQ2dzBhRXJOOXpPaXMwTUJQWFJHb3ZrNWxHQ0h2Y1pqcjl3SzVfUDFZWW5lV21Vd21WUi1mU0dMcXpNNGVyWmNIV3ZyNzkydTRSalpSX1h5cTVCZ2I2VkxhZlNsLXowdmc?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "business"
-      ],
-      "published": "2026-12-30T22:33:52+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-      "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court",
+      "title": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
+      "summary": "New York City Mayor Zohran Kwame Mamdani and Gov. Kathy Hochul unveiled a $1.9 million push funding habeas corpus petitions against ICE detentions.",
+      "url": "https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
         "latest",
-        "world"
+        "politics"
       ],
-      "published": "2026-12-30T22:33:13+00:00",
+      "published": "2026-12-30T23:24:23-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/kathy-hochul-zohran-mamdani.jpeg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
-      "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "latest",
-        "us",
-        "world"
-      ],
-      "published": "2026-12-30T22:23:13+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMirAFBVV95cUxNMTh6WElSNk9mWS0yZE9oVTU5amNhUy1md00yV2MzY19hWWhVYkVsN3ZzQVE1SEdLYVgzMURvdHBCUU5iaVJFalBCOWNGWkpPM0JLMGtzSW4yWDM4ZkZKdE9KakRGejlMc1prb2Z4dUFEeVVMcmJlVGM1dHpNQkZsRkFQSG1GNVdCcGpiNHhmOUNodG4wVGo2MVhzRHBPTlZYR1pLMHp5YXRDcTVJ?oc=5",
-      "title": "Brazil's Lula unveils additional group of ministers for next term",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMTh6WElSNk9mWS0yZE9oVTU5amNhUy1md00yV2MzY19hWWhVYkVsN3ZzQVE1SEdLYVgzMURvdHBCUU5iaVJFalBCOWNGWkpPM0JLMGtzSW4yWDM4ZkZKdE9KakRGejlMc1prb2Z4dUFEeVVMcmJlVGM1dHpNQkZsRkFQSG1GNVdCcGpiNHhmOUNodG4wVGo2MVhzRHBPTlZYR1pLMHp5YXRDcTVJ?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-30T22:22:45+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
-      "title": "Flash floods and avalanches possible as California braces for multi-day storm system through New Year's Day",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "business"
-      ],
-      "published": "2026-12-30T22:20:09+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
+      "feed_id": "fox-news-politics"
     },
     {
       "id": "yt:_56m_negY-s",
@@ -655,23 +1273,6 @@
       "feed_id": "nn-business"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB?oc=5",
-      "title": "Iranian state media carry video threatening Trump shooting",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdFVZeklHSUwtM2twWFFxbjRlSXk3ZXh6SmdIYzQ0SlJDc0h6UjhCa0xlZ2V5Y0RRcEMtRVlNaHhESWVMelJsemlTMklvdUpPWVhtRlFBTlhnUzVLaTR1aGVCVTJZMDYtSC1JN0t6OXRYOFJIbEtKdmQwclRRS21PcEFIejBmVURZamMtNDZqYkhQT3B0ZlJkcnB3bF9FM0w4cEt0ak53YVVHMUFqVC1CYmtB?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-30T22:13:20+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/crime/katie-timmerman-ray-sunshine-sister",
       "title": "Katie Timmerman was 'ray of sunshine,' sister says",
       "summary": "Katie Timmerman was shot and killed by an Oregon police officer on Dec. 15.",
@@ -686,95 +1287,6 @@
       "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/ece463ae-845c-405a-a71b-16515400c2f3-e1798659987493.jpg?w=900",
       "kind": "article",
       "feed_id": "nn-us"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2kteDZBU01zelVVUXJ4bTc1QVd6Y25uc2lhSWNNMHdjWmJZZEE4VFRHOFJMT1lhc1lySndJT19vRXpoV2NrQ3lzbEt4bmhIUHpjUkNvYVFNenBydG5OZUw1SHctV0NpM3pJREk1dUo4TmhmRVdTQ3A2TUZjRWhWZlctLVV4aU5JUU1KdFdXLVE0QjV1TFJmc3cySDVMRGpBckpyQ3dNdnIzeHJYa19yZ2Jhdw?oc=5",
-      "title": "Report: Oregon State star WR Jesse Legree entering transfer portal",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQN2kteDZBU01zelVVUXJ4bTc1QVd6Y25uc2lhSWNNMHdjWmJZZEE4VFRHOFJMT1lhc1lySndJT19vRXpoV2NrQ3lzbEt4bmhIUHpjUkNvYVFNenBydG5OZUw1SHctV0NpM3pJREk1dUo4TmhmRVdTQ3A2TUZjRWhWZlctLVV4aU5JUU1KdFdXLVE0QjV1TFJmc3cySDVMRGpBckpyQ3dNdnIzeHJYa19yZ2Jhdw?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T22:11:55+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjFndF9DcGZpNXBVNk9tRFF4cE1zaUM4VXVHVnJ2dmUzTDExOWdhcFBrbElxYnZmQ3ZjRG5jWnRWV1J2ci11NFlZQWl3aEp2SlRRXy1lT3gxQkM0RlZnUjE2a280ZF94dU9yVHhZMUt1THdIdG90Q0ZUS2RCQ0NOZmV6T1NNTkJQeV9NaDJwQjRidXRnanRJWkdZTzBJYjVvUFY0Qi1WV1I?oc=5",
-      "title": "Ukrainian prisoner of war proposes to girlfriend on camera after release",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjFndF9DcGZpNXBVNk9tRFF4cE1zaUM4VXVHVnJ2dmUzTDExOWdhcFBrbElxYnZmQ3ZjRG5jWnRWV1J2ci11NFlZQWl3aEp2SlRRXy1lT3gxQkM0RlZnUjE2a280ZF94dU9yVHhZMUt1THdIdG90Q0ZUS2RCQ0NOZmV6T1NNTkJQeV9NaDJwQjRidXRnanRJWkdZTzBJYjVvUFY0Qi1WV1I?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world",
-        "latest"
-      ],
-      "published": "2026-12-30T22:10:04+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-      "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "latest",
-        "world"
-      ],
-      "published": "2026-12-30T22:09:48+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
-      "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "world",
-        "latest"
-      ],
-      "published": "2026-12-30T22:08:45+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-      "title": "World shares stay down after hawkish Fed minutes, oil drops",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "latest",
-        "world"
-      ],
-      "published": "2026-12-30T22:04:56+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
     },
     {
       "id": "yt:-BgY-PoISOQ",
@@ -794,56 +1306,20 @@
       "video_id": "-BgY-PoISOQ"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2RvcUo5OS1mN0wweGRFZUtLa0p5Q3hBSy1FYWdoc3NWcWxZU2tQaG5admVvWGd3Unpsd2RRWXA0TTY4VXV5d1hySmJMQVFFT2pqeFlHZ0NmVGNJSGxvT1RhMW9rQW9jdndSeDF2SUhtRzlFZ2c5dkdwdUtodm40al9lc092R2t3MlY1WkFRRHAyLTh2NXdjdEt4eWFhOEhCVEhLOVo4YTZGLWw4ekJlbnZReGQ?oc=5",
-      "title": "Lightning suspend star F Nikita Kucherov without pay pending trade",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX2RvcUo5OS1mN0wweGRFZUtLa0p5Q3hBSy1FYWdoc3NWcWxZU2tQaG5admVvWGd3Unpsd2RRWXA0TTY4VXV5d1hySmJMQVFFT2pqeFlHZ0NmVGNJSGxvT1RhMW9rQW9jdndSeDF2SUhtRzlFZ2c5dkdwdUtodm40al9lc092R2t3MlY1WkFRRHAyLTh2NXdjdEt4eWFhOEhCVEhLOVo4YTZGLWw4ekJlbnZReGQ?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/outkick-sports/rams-qb-stetson-bennett-iv-suspended-violating-nfl-substances-policy-sean-mcvay-cites-honest-mistake",
+      "title": "Rams QB Stetson Bennett IV suspended for violating NFL's substances policy, Sean McVay cites 'honest mistake'",
+      "summary": "Rams coach Sean McVay calls Stetson Bennett IV's NFL suspension an honest mistake from a medication mix-up, with rookie Ty Simpson stepping in as backup.",
+      "url": "https://www.foxnews.com/outkick-sports/rams-qb-stetson-bennett-iv-suspended-violating-nfl-substances-policy-sean-mcvay-cites-honest-mistake",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
-        "sports"
+        "latest"
       ],
-      "published": "2026-12-30T21:57:46+00:00",
+      "published": "2026-12-30T22:00:13-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Stetson-Bennett-IV-Sean-McVay.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmY5ZzZUUVd3ZVBqX3JMbVpuVFFGNGVRUFpPQ2RVenhxM05XTkZqUXBGVFA3ZDd1ajN6Y2hDTGNsNDhjaFJXaTNndmd0TkdxdDBsMEt0TVdFdm0xN0VpZHZyRl8yZ1ZFM29hVVpmZ1hXcXhCRjhoSlViRnVpUGRfX2R4dXVlOGg1VzBBakZnOVFLUVp2QldkWFNLY1N1alNOWXFGYg?oc=5",
-      "title": "Rams QB Stetson Bennett suspended for violating PED policy",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmY5ZzZUUVd3ZVBqX3JMbVpuVFFGNGVRUFpPQ2RVenhxM05XTkZqUXBGVFA3ZDd1ajN6Y2hDTGNsNDhjaFJXaTNndmd0TkdxdDBsMEt0TVdFdm0xN0VpZHZyRl8yZ1ZFM29hVVpmZ1hXcXhCRjhoSlViRnVpUGRfX2R4dXVlOGg1VzBBakZnOVFLUVp2QldkWFNLY1N1alNOWXFGYg?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T21:55:55+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-      "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "latest",
-        "world"
-      ],
-      "published": "2026-12-30T21:55:35+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
+      "feed_id": "fox-news-latest"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/entertainment-news/nyc-gay-bar-apologies-harry-potter-screening-jk-rowling",
@@ -860,6 +1336,23 @@
       "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/6b16daf79f8218.08522715-e1798649899441_c0ad14-e1798662788693.jpeg?w=900",
       "kind": "article",
       "feed_id": "nn-us"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
+      "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+      "summary": "Brandon Johnson sparked backlash from the ADL Midwest and Jewish aldermen after invoking Israel and a \"supremacist view\" claim at a Chicago budget news conference.",
+      "url": "https://www.foxnews.com/politics/chicago-mayor-faces-backlash-over-remarks-jewish-leaders-call-antisemitic",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "politics"
+      ],
+      "published": "2026-12-30T21:45:01-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/chicago-mayor-brandon-johnson-slammed-after-loyola-student-murdered-by-venezuelan-illegal-immigrant-fox-news-001.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-politics"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/politics/trump-vetoes-boebert-water-bill-permitting-reform-tweaks",
@@ -895,126 +1388,86 @@
       "feed_id": "nn-us"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5",
-      "title": "Snap to pay up to $500 million, overhaul platform to settle US teen addiction claims",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs",
+      "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
+      "summary": "DHS says Daniel Felix Paez, an Uber driver accused of kidnapping a Utah teen, reentered the country through Los Angeles International Airport in 2022 under the Biden administration.",
+      "url": "https://www.foxnews.com/politics/biden-admin-let-deported-uber-driver-fly-back-us-teen-assault-charges-dhs",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
         "latest",
-        "business"
+        "politics"
       ],
-      "published": "2026-12-30T21:36:49+00:00",
+      "published": "2026-12-30T21:32:49-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/04/1200/675/homeland-security-logo.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
+      "feed_id": "fox-news-politics"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMixAFBVV95cUxNckR1allhS3NmeDBqbmRBMVluVFZwbHowS1RQSXNxVGMxVFBIUXVnZHlEaW1QV1BpajJubGQ1TG9sckhmczVuYzFvX2tOSjVVcjdQdWU4RXNPMHJyTWl1c1NldW1jNVdHUEx0VldNc0VMcGVkNk9Db0ZfbVNIMnZXcUgwcjFXOURmbVQ0N2kxQk1RX0JDVkpLNzhkRFRmbWJKNXNaU0VhbFQyMkxMeWllOE05NTd4cUwxV3o0Q2JVWlJTaUNm?oc=5",
-      "title": "Nearly 90 people a week died or went missing from dangerous sea crossings in 2026, UN refugee agency says",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNckR1allhS3NmeDBqbmRBMVluVFZwbHowS1RQSXNxVGMxVFBIUXVnZHlEaW1QV1BpajJubGQ1TG9sckhmczVuYzFvX2tOSjVVcjdQdWU4RXNPMHJyTWl1c1NldW1jNVdHUEx0VldNc0VMcGVkNk9Db0ZfbVNIMnZXcUgwcjFXOURmbVQ0N2kxQk1RX0JDVkpLNzhkRFRmbWJKNXNaU0VhbFQyMkxMeWllOE05NTd4cUwxV3o0Q2JVWlJTaUNm?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-business:https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography",
+      "title": "US intelligence agencies warn AI breakthroughs pose urgent risk to public key cryptography",
+      "summary": "The U.S. government flags DSA, deprecated Diffie-Hellman groups and elliptic curve pairing cryptography, urging migration to post-quantum standards.",
+      "url": "https://www.foxbusiness.com/technology/u-s-intelligence-agencies-warn-ai-breakthroughs-pose-urgent-risk-public-key-cryptography",
+      "source": "Fox Business",
+      "source_id": "fox-business",
       "sections": [
-        "world"
+        "business",
+        "tech"
       ],
-      "published": "2026-12-30T21:19:11+00:00",
+      "published": "2026-12-30T21:13:23-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/us-intel-cyber-agencies-ai-encryption-alert.jpg",
       "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
+      "feed_id": "fox-business-technology"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
-      "title": "Judge rejects jury sequestration, pink clothing ban for Lindsay Clancy's US murder retrial",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/outkick-sports/cowboys-star-george-pickens-fined-100000-violating-leagues-media-policy-reports",
+      "title": "Cowboys star George Pickens fined $100,000 for violating the league's media policy: reports",
+      "summary": "Dallas Cowboys star wide receiver George Pickens becomes the first player since 2014 to be fined for violating the league's media policy, according to multiple reports.",
+      "url": "https://www.foxnews.com/outkick-sports/cowboys-star-george-pickens-fined-100000-violating-leagues-media-policy-reports",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
         "latest"
       ],
-      "published": "2026-12-30T21:05:16+00:00",
+      "published": "2026-12-30T21:12:55-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/george-pickens-cowboys-jaguars-nfl-fox-news_.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-latest",
-      "via": "google-news"
+      "feed_id": "fox-news-latest"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-      "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "latest",
-        "world"
-      ],
-      "published": "2026-12-30T20:55:49+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
-      "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/outkick-sports/santos-goalkeeper-diogenes-vinicius-silva-among-four-lost-brazil-boating-accident",
+      "title": "Santos goalkeeper Diogenes Vinicius da Silva among four lost in Brazil boating accident",
+      "summary": "Santos FC goalkeeper Diogenes Vinicius da Silva died at 25 in a boating accident off Buzios, Rio de Janeiro, as police arrested the boat's driver.",
+      "url": "https://www.foxnews.com/outkick-sports/santos-goalkeeper-diogenes-vinicius-silva-among-four-lost-brazil-boating-accident",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
         "latest"
       ],
-      "published": "2026-12-30T20:53:31+00:00",
+      "published": "2026-12-30T21:12:32-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/diogenes-santos-shoots-brasileirao-fox-news_.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-latest",
-      "via": "google-news"
+      "feed_id": "fox-news-latest"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/media/stephen-smith-calls-out-michelle-obama-lecturing-black-men-who-they-should-vote",
+      "title": "Stephen A Smith calls out Michelle Obama for lecturing Black men about who they should vote for",
+      "summary": "Stephen A. Smith said he would vote for Michelle Obama but pushed back on her 2024 election remark that a vote for President Donald Trump was \"a vote against us.\"",
+      "url": "https://www.foxnews.com/media/stephen-smith-calls-out-michelle-obama-lecturing-black-men-who-they-should-vote",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
-        "latest",
-        "business"
+        "latest"
       ],
-      "published": "2026-12-30T20:50:41+00:00",
+      "published": "2026-12-30T20:58:18-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/931/523/stephen-a-smith-michelle-obama.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2NPdHFCMG1YQTJFX09MOWppemRUSEw0SmZINjNGeU5HUGphUnR1SFBLU2dxc1BiVlRPUXkwMWFYZ0t5MzI4LUR4RjVUM1ZkNXB5Yk9VZTRaVnU5Z2dmRUV0dFItclcyQUZab1RLVHktd0xJMU9nYW5MMEYtNmdsSFE5QUVzUXJldWNvQjdHZ1V2U2pYRHVrM24zVVN1cWlwTldSTU50MlNoZ0JVLUVGS1h3RExqUXg1X2gyRg?oc=5",
-      "title": "Horse racing-Champion jockey Loughnane sets British record for most calendar year winners",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX2NPdHFCMG1YQTJFX09MOWppemRUSEw0SmZINjNGeU5HUGphUnR1SFBLU2dxc1BiVlRPUXkwMWFYZ0t5MzI4LUR4RjVUM1ZkNXB5Yk9VZTRaVnU5Z2dmRUV0dFItclcyQUZab1RLVHktd0xJMU9nYW5MMEYtNmdsSFE5QUVzUXJldWNvQjdHZ1V2U2pYRHVrM24zVVN1cWlwTldSTU50MlNoZ0JVLUVGS1h3RExqUXg1X2gyRg?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T20:48:45+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
+      "feed_id": "fox-news-latest"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/crime/can-katie-timmermans-family-sue-over-police-killing",
@@ -1034,125 +1487,54 @@
       "feed_id": "nn-us"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWZ2MzlHYXJhZkh1SWo3WjhZcWgxTGlXc2FyS2Nidk9pYXpxR2UxS1Q4N3BTc2JrT3VaeHZaV0NOc3M3a3hwVWRfV2ZXcVRlemJjUzYxLVZRZTgyT1ZrUkdleVpYMks0amJDN21fYk0zQ3ZDZU1UMHBSc0N1UW5FOWg5bWZoR0g1OHZTMnZnb24zYkZUM3ZJQ3V6bklYTUN1UWlKOWdnYVE?oc=5",
-      "title": "Falcons star RB Bijan Robinson (knee) eyes return vs. Saints",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWZ2MzlHYXJhZkh1SWo3WjhZcWgxTGlXc2FyS2Nidk9pYXpxR2UxS1Q4N3BTc2JrT3VaeHZaV0NOc3M3a3hwVWRfV2ZXcVRlemJjUzYxLVZRZTgyT1ZrUkdleVpYMks0amJDN21fYk0zQ3ZDZU1UMHBSc0N1UW5FOWg5bWZoR0g1OHZTMnZnb24zYkZUM3ZJQ3V6bklYTUN1UWlKOWdnYVE?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/outkick-sports/three-teams-ap-top-25-went-25-0-home-ditching-adidas-basketballs",
+      "title": "Three teams in the AP Top 25 went 25-0 at home, so naturally they're ditching their Adidas basketballs",
+      "summary": "Texas Tech, Texas A&M and Tennessee won all 25 home games they played with Adidas basketballs this season and apparently decided that was enough of that.",
+      "url": "https://www.foxnews.com/outkick-sports/three-teams-ap-top-25-went-25-0-home-ditching-adidas-basketballs",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
-        "sports"
+        "latest"
       ],
-      "published": "2026-12-30T20:46:25+00:00",
+      "published": "2026-12-30T20:40:01-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tennessee-volunteers-basketballs-food-city-center.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
+      "feed_id": "fox-news-latest"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZS11QTdGM0FyX1JLRTRkZ0pxVHBMWWQ5cDNyal9fLUpZbWdyaGgtS1haa0xJT3RWbGp3QldUeDRmYWZnVjRWOU9rUmZtc2xhd2pjaUI1N0E0SFZlcFh2ejBvTWF0X1hWcEx4bVRyT0s1cW5wSUNTSnQ0clBPd3p2Z1lnNlBQeXNUZGJaVG9CbDR0ZFhMd21VQ0xZRW9QUTg2a0VWSXJGa2cyY01YeHBoOGhXSWRkamd6Nk9n?oc=5",
-      "title": "After huge comeback effort, Pacers put fight up against Magic",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZS11QTdGM0FyX1JLRTRkZ0pxVHBMWWQ5cDNyal9fLUpZbWdyaGgtS1haa0xJT3RWbGp3QldUeDRmYWZnVjRWOU9rUmZtc2xhd2pjaUI1N0E0SFZlcFh2ejBvTWF0X1hWcEx4bVRyT0s1cW5wSUNTSnQ0clBPd3p2Z1lnNlBQeXNUZGJaVG9CbDR0ZFhMd21VQ0xZRW9QUTg2a0VWSXJGa2cyY01YeHBoOGhXSWRkamd6Nk9n?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T20:45:44+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
-      "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+      "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+      "summary": "Marco Rubio warned Raúl Castro's grandson the U.S. will strike Cuba again unless the regime cooperates, Bloomberg reported, hours after bombs hit Havana.",
+      "url": "https://www.foxnews.com/world/rubio-kept-secret-backchannel-castro-family-open-after-bombs-fell-havana-shipyard",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
         "latest",
         "world"
       ],
-      "published": "2026-12-30T20:45:30+00:00",
+      "published": "2026-12-30T20:26:12-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/marco-rubio-speaking-cuba-presser.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
+      "feed_id": "fox-news-world"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHdaOHpmUElXU2Uzc1lOeEdHWEVmRnZpYk16YjhnbEdMcmZzd1kwT05VMTZPbkZyS1NpVjhYbEVqUkxMOEZvV2FXcDlvTGxReF9SUEdKa0pUUHZyUXZoM2hDcXNGU0djNWhzdXFSNk8xZ2RMbG9DbzQxam9tTE80T3hTaDRrRDNycHJTYjJoUGd2di1ybHhwVVQ3VENBWWRIZUhsLVlvOEFnUmdVTHc?oc=5",
-      "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcHdaOHpmUElXU2Uzc1lOeEdHWEVmRnZpYk16YjhnbEdMcmZzd1kwT05VMTZPbkZyS1NpVjhYbEVqUkxMOEZvV2FXcDlvTGxReF9SUEdKa0pUUHZyUXZoM2hDcXNGU0djNWhzdXFSNk8xZ2RMbG9DbzQxam9tTE80T3hTaDRrRDNycHJTYjJoUGd2di1ybHhwVVQ3VENBWWRIZUhsLVlvOEFnUmdVTHc?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+      "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+      "summary": "Ecuador's Ministry of National Defense confirmed the Beechcraft King Air 350i crash in Cuenca Wednesday, the second crash there in under three months.",
+      "url": "https://www.foxnews.com/world/dramatic-video-shows-military-plane-slamming-buildings-near-ecuador-airport",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
         "latest",
-        "business"
+        "world"
       ],
-      "published": "2026-12-30T20:44:49+00:00",
+      "published": "2026-12-30T20:25:04-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ecuador-military-plane-crash-firefighters-cuenca.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOemdxSjRpeGphRW1sakwtcmpqcHhUSWVabUdxVUlPdDBSeEF3VVlfdlozMEQxNFdNWGluZmw4X2pXekYzWDd6RHM2R2NjTFZ4RV80aVRjUmxxU3FEWlZhWXRHNGJnQW51S3pkclc3cmFwYXRzT0gtV0lNUFhGNTIxOW9LXzhyLWNKOXpzUXJQTmxOU1ZuUktFTXNRa0c1VHFkVEtFdV93QlktX1RCRVNpVXc2LUJyUnJH?oc=5",
-      "title": "Fed minutes point to greater reliance on repo operations for money market pressure",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOemdxSjRpeGphRW1sakwtcmpqcHhUSWVabUdxVUlPdDBSeEF3VVlfdlozMEQxNFdNWGluZmw4X2pXekYzWDd6RHM2R2NjTFZ4RV80aVRjUmxxU3FEWlZhWXRHNGJnQW51S3pkclc3cmFwYXRzT0gtV0lNUFhGNTIxOW9LXzhyLWNKOXpzUXJQTmxOU1ZuUktFTXNRa0c1VHFkVEtFdV93QlktX1RCRVNpVXc2LUJyUnJH?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "business"
-      ],
-      "published": "2026-12-30T20:37:43+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUtBRm5IUXNxX2tHaWo4SUQzNnlJSXFESWlqTHh4dEZSeDRKZ2tqangzZTF3VXlwd0puZ2sySDFuUkZsNkRHTkRLdlZ6WHpOUWlrb2lxRXpnazc4c3hmcGE5QzBiVkpnbTBnWUQwSGtmTlVydmMwWjl5VnN3WUdDd3dVUmtZOUhWRE5jZDdxT2I5RzZnaXdRZEtkbmJJblFBN1BJOWNMeHREa0pobkE?oc=5",
-      "title": "Galaxy to part ways with GM Will Kuntz after four seasons",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUtBRm5IUXNxX2tHaWo4SUQzNnlJSXFESWlqTHh4dEZSeDRKZ2tqangzZTF3VXlwd0puZ2sySDFuUkZsNkRHTkRLdlZ6WHpOUWlrb2lxRXpnazc4c3hmcGE5QzBiVkpnbTBnWUQwSGtmTlVydmMwWjl5VnN3WUdDd3dVUmtZOUhWRE5jZDdxT2I5RzZnaXdRZEtkbmJJblFBN1BJOWNMeHREa0pobkE?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T20:30:39+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWgzd2RoZmZUOTBwa203N3J0R0lWSmdiZnF0bGFsYmNWcVRIR2JUQ2pkYVBZUzV0NU9xMU9DaGZBT1NLTXpITXJBM2dJNkh6Y1V3bUdQTkx0TmMwRkp3SlBNSUQ0Zmw4eVpteFhkeGlncy1KTnNQaGRuNF9udks5WkJJNWtla29ZMWc1cmd0c3luZVVTTG11ZU03XzZCZkZzTGlvQTdIcXY0bXVGTWY0LUFUZkUyY1RBRFl6YVFEQXRiVnhjTGc?oc=5",
-      "title": "LVMH, Hermès heir Nicolas Puech reach settlement on lost Hermès shares",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWgzd2RoZmZUOTBwa203N3J0R0lWSmdiZnF0bGFsYmNWcVRIR2JUQ2pkYVBZUzV0NU9xMU9DaGZBT1NLTXpITXJBM2dJNkh6Y1V3bUdQTkx0TmMwRkp3SlBNSUQ0Zmw4eVpteFhkeGlncy1KTnNQaGRuNF9udks5WkJJNWtla29ZMWc1cmd0c3luZVVTTG11ZU03XzZCZkZzTGlvQTdIcXY0bXVGTWY0LUFUZkUyY1RBRFl6YVFEQXRiVnhjTGc?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "business"
-      ],
-      "published": "2026-12-30T20:29:25+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-business",
-      "via": "google-news"
+      "feed_id": "fox-news-world"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/politics/dsa-democratic-socialists-cuba-strike-trump",
@@ -1173,21 +1555,20 @@
       "feed_id": "nn-politics"
     },
     {
-      "id": "reuters:https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3pzQURkZk5ockhfQVhINVFmQVlBQ3Z0YXVwOERQSEYwbDhvZHB1QjBVWmFPMEozVE1ZYVdaeGlDR0NQbUQ5cFlRVjZNTnd5R0Jsd3F6b0h0cDl3UGREaS1nekVGdHhaVU81MUZTVlZSRXQ1X3VzbFFkZUM4ZVdlWDByQ3hJSUVEVlZneXViSFhPNjR5THlZNG1xLV9CX1duejhNUXNvTmZOelBGeWVtdm9B?oc=5",
-      "title": "Hawks eager to put 'good vibe' up against struggling Bucks",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3pzQURkZk5ockhfQVhINVFmQVlBQ3Z0YXVwOERQSEYwbDhvZHB1QjBVWmFPMEozVE1ZYVdaeGlDR0NQbUQ5cFlRVjZNTnd5R0Jsd3F6b0h0cDl3UGREaS1nekVGdHhaVU81MUZTVlZSRXQ1X3VzbFFkZUM4ZVdlWDByQ3hJSUVEVlZneXViSFhPNjR5THlZNG1xLV9CX1duejhNUXNvTmZOelBGeWVtdm9B?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
+      "id": "fox-news:https://www.foxnews.com/outkick-sports/rose-parade-delayed-first-time-137-years-storm-texas-wake-forest-game-stays-tap",
+      "title": "Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap",
+      "summary": "The Rose Parade faces its first postponement in its 137-year history as an atmospheric river brings heavy rain, a flood watch and gusty winds to Pasadena.",
+      "url": "https://www.foxnews.com/outkick-sports/rose-parade-delayed-first-time-137-years-storm-texas-wake-forest-game-stays-tap",
+      "source": "Fox News",
+      "source_id": "fox-news",
       "sections": [
-        "sports"
+        "latest"
       ],
-      "published": "2026-12-30T20:17:08+00:00",
+      "published": "2026-12-30T20:14:49-05:00",
       "published_precision": "minute",
-      "thumbnail": null,
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/rose-bowl-parade-pasadena-6.jpg?ve=1&tl=1",
       "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
+      "feed_id": "fox-news-latest"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/business/tech/snap-reaches-350m-settlement-with-dozens-of-states-over-social-media-addiction-claims",
@@ -1205,41 +1586,6 @@
       "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/AP24249692987297-e1759585540460_e08b1f.jpg?w=900",
       "kind": "article",
       "feed_id": "nn-business"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTh0ZGtQTWx0MUxxUy15bXBmT3BuN0NMYjNGQzRIeEpMNUlFMGdqNllQY2tlRVI1SFFmbi1tY0FkTllBOFFDM2loVGZXQmhsTHpCdVZOajl2QkNNbkhzR2tIWHRUODNWbkl2YjhrbXYwcVAweFZ5ZXJyMW5NZ1N3U0h5U1kyR0piTTk3V3BWQVpuaEVmaUdfTXB6MERUMWR3dGV3dDJSbHMwSDRvWkpqeThuZXVtaWM?oc=5",
-      "title": "Slipping Lightning have chance to gain ground vs. battered Canadiens",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLTh0ZGtQTWx0MUxxUy15bXBmT3BuN0NMYjNGQzRIeEpMNUlFMGdqNllQY2tlRVI1SFFmbi1tY0FkTllBOFFDM2loVGZXQmhsTHpCdVZOajl2QkNNbkhzR2tIWHRUODNWbkl2YjhrbXYwcVAweFZ5ZXJyMW5NZ1N3U0h5U1kyR0piTTk3V3BWQVpuaEVmaUdfTXB6MERUMWR3dGV3dDJSbHMwSDRvWkpqeThuZXVtaWM?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "sports"
-      ],
-      "published": "2026-12-30T20:10:53+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-sports",
-      "via": "google-news"
-    },
-    {
-      "id": "reuters:https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-      "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-      "source": "Reuters",
-      "source_id": "reuters",
-      "sections": [
-        "latest",
-        "world"
-      ],
-      "published": "2026-12-30T20:03:46+00:00",
-      "published_precision": "minute",
-      "thumbnail": null,
-      "kind": "article",
-      "feed_id": "reuters-world",
-      "via": "google-news"
     },
     {
       "id": "yt:KjCZjAwf-T0",
@@ -2610,56 +2956,6 @@
       "feed_id": "nn-us"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
-      "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
-      "summary": "Kim Jong Un vowed to expand North Korea's nuclear arsenal, citing U.S. strikes on Cuba as proof that only nuclear weapons states can deter Washington.",
-      "url": "https://www.foxnews.com/world/trumps-cuba-strikes-fuel-kim-jong-uns-case-expanding-north-koreas-nuclear-arsenal",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest",
-        "world"
-      ],
-      "published": "2026-12-30T11:04:25-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/kim-jong-un-sinuiju-greenhouse-farm.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-world"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/flashback-inside-aocs-soros-backed-trip-latin-america-luxury-hotels-communist-meetings",
-      "title": "FLASHBACK: Inside AOC's Soros-backed trip through Latin America — from luxury hotels to communist meetings",
-      "summary": "Alexandria Ocasio-Cortez's Soros-funded Latin America trip included luxury hotels and meetings with Communist Party officials, congressional filings show.",
-      "url": "https://www.foxnews.com/politics/flashback-inside-aocs-soros-backed-trip-latin-america-luxury-hotels-communist-meetings",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest",
-        "politics"
-      ],
-      "published": "2026-12-30T11:00:58-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/AOCLatinAmeriaTrip.jpeg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/entertainment/monica-lewinsky-gets-candid-very-dark-moments-nearly-30-years-after-bill-clinton-affair",
-      "title": "Monica Lewinsky gets candid on ‘very dark moments’ nearly 30 years after Bill Clinton affair",
-      "summary": "Monica Lewinsky opens up about \"very dark times,\" resilience and healing nearly three decades after the Clinton White House scandal reshaped her life.",
-      "url": "https://www.foxnews.com/entertainment/monica-lewinsky-gets-candid-very-dark-moments-nearly-30-years-after-bill-clinton-affair",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-30T11:00:24-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/monicalewinsky-red-dress.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/politics/truth-api-judge-ruling-trump-truth-social",
       "title": "Judge says Trump's paid early access to Truth Social posts likely violates First Amendment",
       "summary": "Subscribers can pay up to $100,000 a month for a feed of posts from the platform's 10 most influential accounts.",
@@ -2676,87 +2972,6 @@
       "feed_id": "nn-politics"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties",
-      "title": "Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties",
-      "summary": "James Uthmeier says a Florida murder warrant against Raul Castro blocks any presidential pardon as Trump's Cuba strikes hit missile sites near Key West.",
-      "url": "https://www.foxnews.com/politics/florida-readies-pardon-proof-raul-castro-case-brought-us-probes-dsa-cuba-ties",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest",
-        "politics"
-      ],
-      "published": "2026-12-30T10:56:51-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/raul-castro-havana-appearance.jpeg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/media/game-of-thrones-star-defends-joining-harry-potter-calls-nuance-rowling-trans-debate",
-      "title": "‘Game of Thrones’ star defends joining Harry Potter, calls for ‘nuance’ in Rowling trans debate",
-      "summary": "Kit Harington, cast as Gilderoy Lockhart in HBO's \"Harry Potter\" series, calls for compassion and nuance over J.K. Rowling's views on transgender issues.",
-      "url": "https://www.foxnews.com/media/game-of-thrones-star-defends-joining-harry-potter-calls-nuance-rowling-trans-debate",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-30T10:54:05-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Whitney-Friedlander-and-J.K.-Rowling_002.png?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/outkick-sports/guilty-pleas-pile-up-across-mlb-nba-fbi-gambling-investigations-reach-sentencing-phase",
-      "title": "Guilty pleas pile up across MLB and NBA as FBI gambling investigations reach sentencing phase",
-      "summary": "From Emmanuel Clase's conviction to Malik Beasley's guilty plea and a CBA fixing scheme, 2025's sports betting scandals ended with jail time looming.",
-      "url": "https://www.foxnews.com/outkick-sports/guilty-pleas-pile-up-across-mlb-nba-fbi-gambling-investigations-reach-sentencing-phase",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-30T10:53:06-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/10/1200/675/kash-patel-at-sports-betting-arrests-conference.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/outkick-sports/fans-breaking-pitchforks-torches-espn-cut-pop-tarts-bowl-snackrifice",
-      "title": "Fans were breaking out pitchforks and torches after ESPN cut away from Pop-Tarts Bowl's 'Snackrifice'",
-      "summary": "Oklahoma State Cowboys routed the Clemson Tigers 44-21 in the Pop-Tarts Bowl, but ESPN skipped the mascot-eating ceremony, sending fans to ESPN+.",
-      "url": "https://www.foxnews.com/outkick-sports/fans-breaking-pitchforks-torches-espn-cut-pop-tarts-bowl-snackrifice",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-30T10:44:55-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/pop-tarts-bowl-26-snackrifice.png?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-latest"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
-      "title": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
-      "summary": "Chuck Schumer passed over Abdul El-Sayed for the Senate Foreign Relations Committee, giving John Fetterman the coveted seat amid a deepening rift.",
-      "url": "https://www.foxnews.com/politics/schumer-snubs-el-sayed-gives-fetterman-key-position-incoming-dem-wanted",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-30T10:42:08-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/fetterman-and-el-sayed-together.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/missing/virginia-gina-warren-missing-davie",
       "title": "Florida mom vanishes, leaving car and belongings behind",
       "summary": "A neighbor's Ring camera showed Gina Warren on the phone in her car the morning she disappeared, her friend says.",
@@ -2771,102 +2986,6 @@
       "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-June-29-2026-at-02.32.20-2-15.png?w=900",
       "kind": "article",
       "feed_id": "nn-us"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/dem-governor-snubs-teachers-unions-draws-fire-joining-trump-backed-program",
-      "title": "Dem governor snubs teachers unions and draws fire for joining Trump-backed program",
-      "summary": "Incoming Michigan Senate Majority Leader Darrin Camilleri blasts Gov. Gretchen Whitmer's opt-in to Trump's voucher scheme as a threat to public schools.",
-      "url": "https://www.foxnews.com/politics/dem-governor-snubs-teachers-unions-draws-fire-joining-trump-backed-program",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-30T10:17:24-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/whitmer-trump.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes",
-      "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
-      "summary": "The White House claims Beijing runs three signals intelligence facilities in Cuba, but researchers say evidence does not prove China operates Bejucal.",
-      "url": "https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-30T09:54:01-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/07/931/523/CSIS-4.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong",
-      "title": "Nikki Haley speaks out against Cuba strike, says GOP must 'focus on what makes our party strong'",
-      "summary": "Nikki Haley breaks with Donald Trump over his Cuba attack, calling the strikes unnecessary and urging sanctions on Russia and pushback on China instead.",
-      "url": "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-30T08:58:19-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/nikki-haley-1.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/tech/meta-urges-iphone-owners-update-dangerous-malware",
-      "title": "Meta urges iPhone owners to update over dangerous malware",
-      "summary": "Meta is logging Facebook and Instagram users out until they update iPhones against DarkSword malware, which can infect a device by loading a webpage.",
-      "url": "https://www.foxnews.com/tech/meta-urges-iphone-owners-update-dangerous-malware",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "tech"
-      ],
-      "published": "2026-12-30T08:41:02-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/iPhone-Meta-Photo-3.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-tech"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/health/us-sees-nearly-10000-measles-cases-2026-reports-all-but-5-states",
-      "title": "US sees nearly 10,000 measles cases in 2026, with reports in all but 5 states",
-      "summary": "The United States has logged 9,934 measles cases across 45 states in 2026, with Wisconsin leading at 3,001 and Pennsylvania reporting 11 deaths, per CDC.",
-      "url": "https://www.foxnews.com/health/us-sees-nearly-10000-measles-cases-2026-reports-all-but-5-states",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "health"
-      ],
-      "published": "2026-12-30T08:21:32-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/1200/675/baby-mmr-vaccine-texas.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-health"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/democrats-attack-trump-cuba-strike-clinton-obama-biden-bypassed-congress",
-      "title": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
-      "summary": "Donald Trump's Cuba strike on Truth Social claimed to target drones and missiles, but Chuck Schumer says the Gang of Eight was never briefed in advance.",
-      "url": "https://www.foxnews.com/politics/democrats-attack-trump-cuba-strike-clinton-obama-biden-bypassed-congress",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-30T08:00:42-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-cuba-presser.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/business/tech/ai/ap-hacker-stole-gemini-4-ai-code-in-christmas-intrusion-google-says",
@@ -2989,7 +3108,7 @@
     {
       "id": "newsnation:https://www.newsnationnow.com/animals/help-name-this-baby-pygmy-hippo",
       "title": "Not just 'Poppy's Brother': Help zoo name newborn pygmy hippo",
-      "summary": "Despite stepping into the spotlight, the baby pygmy hippo needs a name.",
+      "summary": "Despite stepping into the spotlight, the baby pygmy hippo still doesn't have a name.",
       "url": "https://www.newsnationnow.com/animals/help-name-this-baby-pygmy-hippo",
       "source": "NewsNation",
       "source_id": "newsnation",
@@ -3117,88 +3236,6 @@
       "published": "2026-12-29T21:43:17+00:00",
       "published_precision": "minute",
       "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled_68a605.png?w=900",
-      "kind": "article",
-      "feed_id": "nn-us"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/entertainment-news/sean-diddy-combs-jan-7-2028-prison-release",
-      "title": "Sean Combs gets new prison release date, Federal Bureau of Prisons reveals",
-      "summary": "Combs’ release date has shifted multiple times in recent months, changing twice in November.",
-      "url": "https://www.newsnationnow.com/entertainment-news/sean-diddy-combs-jan-7-2028-prison-release",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-29T21:36:43+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/04/69d829c0504d17.21803305.jpeg?w=900",
-      "kind": "article",
-      "feed_id": "nn-latest"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/us-news/military/f16-planes-catch-fire-collision-tucson-international-airport",
-      "title": "F-16 planes catch fire after collision at Tucson International Airport",
-      "summary": "Tucson International Airport confirmed the incident in a statement.",
-      "url": "https://www.newsnationnow.com/us-news/military/f16-planes-catch-fire-collision-tucson-international-airport",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "latest",
-        "us"
-      ],
-      "published": "2026-12-29T21:35:07+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/65e1126dc49e17.76615245.jpeg?w=900",
-      "kind": "article",
-      "feed_id": "nn-us"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/health/tripledemic-tennessee-flu-pneumonia",
-      "title": "'Tripledemic' expected in Tennessee after holiday gatherings, health experts say",
-      "summary": "Three children have died in Tennessee from the flu, and health experts are now anticipating a \"tripledemic\" following holiday gatherings.",
-      "url": "https://www.newsnationnow.com/health/tripledemic-tennessee-flu-pneumonia",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "us",
-        "health"
-      ],
-      "published": "2026-12-29T21:34:48+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Tripledemic.jpg?w=900",
-      "kind": "article",
-      "feed_id": "nn-health"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/good-news/las-vegas-grandmother-gifted-suv-autistic-therapy",
-      "title": "Las Vegas grandmother gifted SUV to care for granddaughter",
-      "summary": "She says the donation will finally give her the independence to get her autistic granddaughter to vital therapy appointments.",
-      "url": "https://www.newsnationnow.com/good-news/las-vegas-grandmother-gifted-suv-autistic-therapy",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "us"
-      ],
-      "published": "2026-12-29T21:31:54+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/3d61a821-53dc-41be-87f1-8bd035f5b751-e1798505039601.jpg?w=900",
-      "kind": "article",
-      "feed_id": "nn-us"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/us-news/search-missing-man-big-sur-california-coast",
-      "title": "Search for missing 23-year-old swept into California ocean continues",
-      "summary": "A California man is missing after being swept into the ocean while fishing Sunday.",
-      "url": "https://www.newsnationnow.com/us-news/search-missing-man-big-sur-california-coast",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "us"
-      ],
-      "published": "2026-12-29T21:24:02+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-2171220862.jpg?w=900",
       "kind": "article",
       "feed_id": "nn-us"
     },
@@ -3395,8 +3432,8 @@
       ],
       "published": "2026-12-28T22:26:15+00:00",
       "published_precision": "minute",
-      "published_text": "1 day ago",
-      "thumbnail": "https://i1.ytimg.com/vi/Txpwaplko4s/hqdefault.jpg",
+      "published_text": "2 days ago",
+      "thumbnail": "https://i.ytimg.com/vi/Txpwaplko4s/hq720.jpg?sqp=-oaymwEXCNAFEJQDSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBhs7YXWgPIjDJUn3HE6oVfBtCxbA",
       "kind": "video",
       "feed_id": "tousi-tv",
       "video_id": "Txpwaplko4s",
@@ -4066,7 +4103,7 @@
       "kind": "video",
       "feed_id": "pbd-podcast",
       "video_id": "cnbz1VoeYbk",
-      "published_text": "5 days ago"
+      "published_text": "6 days ago"
     },
     {
       "id": "fox-business:https://www.foxbusiness.com/technology/why-investors-suddenly-obsessed-2-century-old-analog-brands",
@@ -4627,7 +4664,7 @@
       "kind": "video",
       "feed_id": "pbd-podcast",
       "video_id": "cnILwywWwxQ",
-      "published_text": "7 days ago"
+      "published_text": "8 days ago"
     },
     {
       "id": "yt:hyf37eDcbDo",
@@ -5027,22 +5064,6 @@
       "video_id": "Nt4jgmDXLB4"
     },
     {
-      "id": "fox-business:https://www.foxbusiness.com/economy/gas-prices-drop-3-34-gallon-lowest-since-march-white-house-memo-hails",
-      "title": "Gas prices drop to $3.34 a gallon, lowest since March, White House memo hails",
-      "summary": "AAA data shows regular gasoline at $3.34 a gallon, the lowest since early March, as a 12-week slide in gas prices arrives just as holiday travel ramps up.",
-      "url": "https://www.foxbusiness.com/economy/gas-prices-drop-3-34-gallon-lowest-since-march-white-house-memo-hails",
-      "source": "Fox Business",
-      "source_id": "fox-business",
-      "sections": [
-        "business"
-      ],
-      "published": "2026-12-20T14:20:15-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://static.foxbusiness.com/foxbusiness.com/content/uploads/2026/09/gas-station-texas.jpg",
-      "kind": "article",
-      "feed_id": "fox-business-economy"
-    },
-    {
       "id": "yt:iVNdJIr8Sc8",
       "title": "How EASY Is Divorce in Islam?",
       "summary": "Islamic divorce practices have generated debate over marital rights and legal protections. India outlawed instantaneous triple talaq in 2019, illustrating how modern legal systems can restrict practices associated with traditional religious jurisprudence.",
@@ -5296,7 +5317,7 @@
       "kind": "video",
       "feed_id": "pbd-podcast",
       "video_id": "XfJW8_uHuXQ",
-      "published_text": "12 days ago"
+      "published_text": "13 days ago"
     },
     {
       "id": "yt:etxXgP9_7-0",
@@ -5552,7 +5573,7 @@
       "kind": "video",
       "feed_id": "tousi-tv",
       "video_id": "-HhJjjKajZk",
-      "published_text": "3 weeks ago"
+      "published_text": "4 weeks ago"
     },
     {
       "id": "yt:ptnC5BJZTeU",
@@ -6043,7 +6064,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:33.499886-06:00",
+      "checked": "2026-12-31T01:37:30.289547-06:00",
       "error": null
     },
     {
@@ -6053,7 +6074,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:33.631234-06:00",
+      "checked": "2026-12-31T01:37:30.449277-06:00",
       "error": null
     },
     {
@@ -6063,7 +6084,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:33.686076-06:00",
+      "checked": "2026-12-31T01:37:30.571014-06:00",
       "error": null
     },
     {
@@ -6073,7 +6094,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:33.746780-06:00",
+      "checked": "2026-12-31T01:37:30.685520-06:00",
       "error": null
     },
     {
@@ -6083,7 +6104,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:33.815568-06:00",
+      "checked": "2026-12-31T01:37:30.796327-06:00",
       "error": null
     },
     {
@@ -6093,7 +6114,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:33.873881-06:00",
+      "checked": "2026-12-31T01:37:30.934019-06:00",
       "error": null
     },
     {
@@ -6103,7 +6124,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:33.929341-06:00",
+      "checked": "2026-12-31T01:37:31.053760-06:00",
       "error": null
     },
     {
@@ -6113,7 +6134,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:33.979579-06:00",
+      "checked": "2026-12-31T01:37:31.157152-06:00",
       "error": null
     },
     {
@@ -6123,7 +6144,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:34.161718-06:00",
+      "checked": "2026-12-31T01:37:31.475537-06:00",
       "error": null
     },
     {
@@ -6133,7 +6154,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:34.525656-06:00",
+      "checked": "2026-12-31T01:37:31.570457-06:00",
       "error": null
     },
     {
@@ -6143,7 +6164,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:34.867755-06:00",
+      "checked": "2026-12-31T01:37:31.705988-06:00",
       "error": null
     },
     {
@@ -6153,7 +6174,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:34.924566-06:00",
+      "checked": "2026-12-31T01:37:31.869075-06:00",
       "error": null
     },
     {
@@ -6163,7 +6184,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-30T18:49:35.105949-06:00",
+      "checked": "2026-12-31T01:37:32.071517-06:00",
       "error": null
     },
     {
@@ -6173,7 +6194,7 @@
       "ok": true,
       "count": 100,
       "http": 200,
-      "checked": "2026-12-30T18:49:35.332064-06:00",
+      "checked": "2026-12-31T01:37:32.284759-06:00",
       "error": null
     },
     {
@@ -6181,9 +6202,9 @@
       "name": "Reuters — U.S.",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/world/us&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "http": 200,
-      "checked": "2026-12-30T18:49:35.426457-06:00",
+      "checked": "2026-12-31T01:37:32.794201-06:00",
       "error": null
     },
     {
@@ -6191,9 +6212,9 @@
       "name": "Reuters — World",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/world&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 95,
+      "count": 99,
       "http": 200,
-      "checked": "2026-12-30T18:49:35.600303-06:00",
+      "checked": "2026-12-31T01:37:33.042125-06:00",
       "error": null
     },
     {
@@ -6201,9 +6222,9 @@
       "name": "Reuters — Business",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/business&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 36,
+      "count": 45,
       "http": 200,
-      "checked": "2026-12-30T18:49:35.895252-06:00",
+      "checked": "2026-12-31T01:37:33.430386-06:00",
       "error": null
     },
     {
@@ -6213,7 +6234,7 @@
       "ok": true,
       "count": 100,
       "http": 200,
-      "checked": "2026-12-30T18:49:36.102549-06:00",
+      "checked": "2026-12-31T01:37:33.774099-06:00",
       "error": null
     },
     {
@@ -6221,9 +6242,9 @@
       "name": "Reuters — Technology",
       "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/technology&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 13,
+      "count": 12,
       "http": 200,
-      "checked": "2026-12-30T18:49:36.577986-06:00",
+      "checked": "2026-12-31T01:37:34.244452-06:00",
       "error": null
     },
     {
@@ -6231,9 +6252,9 @@
       "name": "Reuters — Health",
       "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/business/healthcare-pharmaceuticals&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 12,
+      "count": 13,
       "http": 200,
-      "checked": "2026-12-30T18:49:36.753888-06:00",
+      "checked": "2026-12-31T01:37:34.483172-06:00",
       "error": null
     },
     {
@@ -6241,9 +6262,9 @@
       "name": "Reuters — Sports",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/sports&hl=en-US&gl=US&ceid=US:en",
       "ok": true,
-      "count": 100,
+      "count": 77,
       "http": 200,
-      "checked": "2026-12-30T18:49:37.014751-06:00",
+      "checked": "2026-12-31T01:37:34.746636-06:00",
       "error": null
     },
     {
@@ -6251,9 +6272,9 @@
       "name": "NewsNation — Latest",
       "url": "https://www.newsnationnow.com/feed/",
       "ok": true,
-      "count": 16,
+      "count": 13,
       "http": 200,
-      "checked": "2026-12-30T18:49:37.353959-06:00",
+      "checked": "2026-12-31T01:37:35.111119-06:00",
       "error": null
     },
     {
@@ -6263,7 +6284,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-30T18:49:37.750262-06:00",
+      "checked": "2026-12-31T01:37:35.277058-06:00",
       "error": null
     },
     {
@@ -6273,7 +6294,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-30T18:49:38.612960-06:00",
+      "checked": "2026-12-31T01:37:35.381291-06:00",
       "error": null
     },
     {
@@ -6283,7 +6304,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-30T18:49:39.564310-06:00",
+      "checked": "2026-12-31T01:37:35.455951-06:00",
       "error": null
     },
     {
@@ -6293,7 +6314,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-30T18:49:40.822269-06:00",
+      "checked": "2026-12-31T01:37:35.567820-06:00",
       "error": null
     },
     {
@@ -6303,7 +6324,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-30T18:49:40.892124-06:00",
+      "checked": "2026-12-31T01:37:36.814089-06:00",
       "error": null
     },
     {
@@ -6312,11 +6333,11 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCjJec0wv1EUomjrBNt1xCTA",
       "channel_id": "UCjJec0wv1EUomjrBNt1xCTA",
       "ok": true,
-      "count": 15,
-      "http": 200,
-      "checked": "2026-12-30T18:49:41.011924-06:00",
+      "count": 30,
+      "http": "503,200",
+      "checked": "2026-12-31T01:37:37.623301-06:00",
       "error": null,
-      "method": "youtube-atom"
+      "method": "youtube-channel-page"
     },
     {
       "id": "pbd-podcast",
@@ -6324,11 +6345,11 @@
       "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGX7nGXpz-CmO_Arg-cgJ7A",
       "channel_id": "UCGX7nGXpz-CmO_Arg-cgJ7A",
       "ok": true,
-      "count": 15,
-      "http": 200,
-      "checked": "2026-12-30T18:49:41.164100-06:00",
+      "count": 30,
+      "http": "503,200",
+      "checked": "2026-12-31T01:37:48.525965-06:00",
       "error": null,
-      "method": "youtube-atom"
+      "method": "youtube-channel-page"
     }
   ],
   "sources": [
