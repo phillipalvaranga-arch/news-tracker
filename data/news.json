@@ -1,8 +1,125 @@
 {
-  "updated": "2026-12-31T20:09:00.528349-06:00",
+  "updated": "2027-01-01T03:44:30.299090-06:00",
   "timezone": "America/Chicago",
   "item_count": 360,
   "items": [
+    {
+      "id": "newsnation:https://www.newsnationnow.com/us-news/mid-south/kentucky-safe-haven-baby-box-newborn-surrendered",
+      "title": "Newborn safely surrendered at Louisville Safe Haven Baby Box",
+      "summary": "Kentucky now has 73 Safe Haven Baby Boxes, and seven newborns have been surrendered through the program since 2023.",
+      "url": "https://www.newsnationnow.com/us-news/mid-south/kentucky-safe-haven-baby-box-newborn-surrendered",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "us"
+      ],
+      "published": "2027-01-01T07:03:25+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/990251511_1531143615775683_1324559672161980002_n.jpg?w=540",
+      "kind": "article",
+      "feed_id": "nn-us"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/good-news/ups-worker-finds-owners-unmarked-christmas-gift",
+      "title": "UPS worker tracks down owners of unmarked Christmas gift",
+      "summary": "The only clue was a card taped to a gift-wrapped box.",
+      "url": "https://www.newsnationnow.com/good-news/ups-worker-finds-owners-unmarked-christmas-gift",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "us"
+      ],
+      "published": "2027-01-01T06:58:07+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/melissa-stamp-ups-worker.jpeg?w=900",
+      "kind": "article",
+      "feed_id": "nn-us"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/health/glp1-use-fatty-liver-disease-study",
+      "title": "GLP-1 use may help people with fatty livers avoid heart trouble: Study",
+      "summary": "Researchers stressed that more study is needed to validate their findings.",
+      "url": "https://www.newsnationnow.com/health/glp1-use-fatty-liver-disease-study",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "health"
+      ],
+      "published": "2027-01-01T05:44:51+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-2279484907.jpg?w=900",
+      "kind": "article",
+      "feed_id": "nn-health"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/politics/trump-iran-misbehaving-cuba",
+      "title": "Trump to NewsNation: Iran 'misbehaving,' all options on table with Cuba",
+      "summary": "Trump’s remarks came as he attended a New Year’s event at his Mar-a-Lago residence in Palm Beach, Florida.",
+      "url": "https://www.newsnationnow.com/politics/trump-iran-misbehaving-cuba",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "latest",
+        "world",
+        "politics"
+      ],
+      "published": "2027-01-01T03:41:21+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-2312014003.jpg?w=900",
+      "kind": "article",
+      "feed_id": "nn-politics"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/us-news/west/california-high-court-rejects-governors-request-to-commute-hundreds-of-death-row-sentences",
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "summary": "State law requires four justices to approve certain commutations, and Newsom failed to secure enough support.",
+      "url": "https://www.newsnationnow.com/us-news/west/california-high-court-rejects-governors-request-to-commute-hundreds-of-death-row-sentences",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "latest",
+        "politics"
+      ],
+      "published": "2027-01-01T03:36:04+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/AP26345680308785.jpg?w=900",
+      "kind": "article",
+      "feed_id": "nn-politics"
+    },
+    {
+      "id": "newsnation:https://www.newsnationnow.com/us-news/2027-laws-pet-custody-human-composting",
+      "title": "New laws taking effect in 2027: Pet custody, human composting",
+      "summary": "These are a few of the changes being implemented across the U.S. as new state laws passed by legislatures take effect Jan. 1.",
+      "url": "https://www.newsnationnow.com/us-news/2027-laws-pet-custody-human-composting",
+      "source": "NewsNation",
+      "source_id": "newsnation",
+      "sections": [
+        "us",
+        "politics"
+      ],
+      "published": "2027-01-01T02:56:27+00:00",
+      "published_precision": "minute",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-164999545.jpg?w=900",
+      "kind": "article",
+      "feed_id": "nn-politics"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban",
+      "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+      "summary": "The Second Amendment Foundation seeks summary judgment against New York's public transit gun ban, arguing the law leaves law-abiding riders defenseless.",
+      "url": "https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "politics"
+      ],
+      "published": "2027-01-01T02:00:15-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kathy-hochul-12-15.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-politics"
+    },
     {
       "id": "newsnation:https://www.newsnationnow.com/us-news/midwest/ohio-train-derailment/165m-settlements-east-palestine-train-derailment",
       "title": "$165M settlements agreed after East Palestine train derailment",
@@ -53,6 +170,23 @@
       "kind": "article",
       "feed_id": "reuters-sports",
       "via": "google-news"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
+      "title": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
+      "summary": "Eighteen passenger planes and 19 cargo jets cross time zones to arrive a day earlier, allowing travelers and crews to ring in the New Year twice.",
+      "url": "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2027-01-01T01:11:47-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/931/523/planes-sunset-sky.png?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-world"
     },
     {
       "id": "reuters:https://news.google.com/rss/articles/CBMivgFBVV95cUxNUklzbmFuclphbzF6U2VSRnlnRTFqZ2ZqR05OMjBSVk0yaldQTFpDejdYZW9mX1JvR0Y3UHF1T05LS2JVdTYyYk94SUhBeC1PS05YRVFhZ0JwLVBuaEw4Z1FYdGxYZEtuVkFBekxpa21MZHFxQmZSaHJhR2lpZlRSVl9OaHB6bGxnSDhYLW5qZHp2bXpKS3FEcnpmMjItZE9SWm5qUlhUNW14WHFEdmxiV2JJenUxYzd4dXV0QlJ3?oc=5",
@@ -267,7 +401,7 @@
     {
       "id": "newsnation:https://www.newsnationnow.com/entertainment-news/new-years-eve-2027-newsnation-celebrates",
       "title": "New Year's Eve 2027: NewsNation celebrates across 4 time zones",
-      "summary": "NewsNation rings in 2027 with celebrity hosts, musical performances and celebrations across four time zones.",
+      "summary": "The party stretched from New York to Las Vegas and Los Angeles, with a drone show planned over Dallas.",
       "url": "https://www.newsnationnow.com/entertainment-news/new-years-eve-2027-newsnation-celebrates",
       "source": "NewsNation",
       "source_id": "newsnation",
@@ -277,9 +411,25 @@
       ],
       "published": "2026-12-31T23:57:16+00:00",
       "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-2311704231.jpg?w=900",
+      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-2312463700.jpg?w=900",
       "kind": "article",
       "feed_id": "nn-us"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/outkick-sports/bengals-clinch-afc-north-title-dramatic-overtime-win-ravens-new-years-eve",
+      "title": "Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve",
+      "summary": "Ja'Marr Chase caught two touchdowns from Joe Burrow on New Year's Eve as the Bengals and Ravens battled with the AFC North title on the line.",
+      "url": "https://www.foxnews.com/outkick-sports/bengals-clinch-afc-north-title-dramatic-overtime-win-ravens-new-years-eve",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest"
+      ],
+      "published": "2026-12-31T23:55:14-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Cincinnati-Bengals-defense.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-latest"
     },
     {
       "id": "reuters:https://news.google.com/rss/articles/CBMivwFBVV95cUxOTGRtMzg4c0RlemRXSkZEWUxMYlN3UGc2cm8yQ21PenpmRmk5Mll5VUJfRThXS3JOS0h4Q0ZUdU5ab3NweFpIZVBoYzUxMUR3SFVDNk84cjhQRk4zYk5EaHZDbHJRZGMzSC1qbDFqallDQkM5NnhHX29uVEFmMWhuZkdqeUlMMG5Ta3Z3SlEtSzNzMk9wY095QnphTFVEcFJyV0gxTmE5S1pIekp5bG5kMVd1SjVPWEhPSlctRVoxTQ?oc=5",
@@ -563,6 +713,23 @@
       "video_id": "YsMGK7KtWMs"
     },
     {
+      "id": "fox-news:https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+      "title": "California Supreme Court blocks Newsom's death row clemency push",
+      "summary": "The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row.",
+      "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "politics"
+      ],
+      "published": "2026-12-31T22:54:38-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2022/11/931/523/Newsom-3.jpg?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-politics"
+    },
+    {
       "id": "reuters:https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ19JczZMeS0ySUFFVjdYU2VZMm03VEVZeW1hT1UzejZ4MUJhV0N0QWRfMmN4MklQNFJrbzN4WUdLQVNpSlpBSDVlNXhET1B1eUVXZVUtSnRXa2h4dlFkbFF5MkRaTHFJNndmcDhJUGlCR3lERDZ4WlhCQVVkZUhzazM3ZmVKYi1VNzFtV1U0ZXI2NE9XTWJ0SFdvT29CVnZtc183SFd5emc4NEN5?oc=5",
       "title": "Donovan Mitchell, Cavaliers add to Clippers' road woes",
       "summary": "",
@@ -752,6 +919,23 @@
       "kind": "article",
       "feed_id": "reuters-world",
       "via": "google-news"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
+      "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+      "summary": "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of \"Star Wars.\"",
+      "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "world"
+      ],
+      "published": "2026-12-31T22:21:01-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/new-years-sydney-3.png?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-world"
     },
     {
       "id": "reuters:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWRmWEhGc1ZiQnUtUkpZbmRjVl9Cd2s3MnNUZnBiY1dLM0hTVmVqY2ZlTmxISDBtSkVtQm5IcVl0a2xYcU5Kd24yckJKSjY3SHRrWHBYTk9sMHU2MWQzSFkwRGgtak9xejd2bENRNFAySDdLLTgzTjYySzRzYTE0R0NxOE0yamdBT25GUV94NGtLUGhIRENySkVyZVBPOHFUWVlMRlI0N3p0UQ?oc=5",
@@ -1081,6 +1265,23 @@
       "kind": "article",
       "feed_id": "reuters-sports",
       "via": "google-news"
+    },
+    {
+      "id": "fox-news:https://www.foxnews.com/us/watch-three-women-stroll-wrong-texas-home-apologize-doorbell-camera-viral-video",
+      "title": "WATCH: Three women stroll into wrong Texas home, then apologize to doorbell camera in viral video",
+      "summary": "A Texas homeowner's doorbell camera caught three women walking into her Beaumont home by mistake before politely apologizing on their way out.",
+      "url": "https://www.foxnews.com/us/watch-three-women-stroll-wrong-texas-home-apologize-doorbell-camera-viral-video",
+      "source": "Fox News",
+      "source_id": "fox-news",
+      "sections": [
+        "latest",
+        "us"
+      ],
+      "published": "2026-12-31T21:11:45-05:00",
+      "published_precision": "minute",
+      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Grannies-4.png?ve=1&tl=1",
+      "kind": "article",
+      "feed_id": "fox-news-us"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/health/eli-lilly-2-month-discount-zepbound",
@@ -2831,22 +3032,6 @@
       "feed_id": "nn-us"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/politics/treasury-touts-trump-accounts-groundbreaking-success-15b-contributed-us-children",
-      "title": "Treasury touts Trump Accounts’ ‘groundbreaking’ success with $15B contributed to US children",
-      "summary": "The Treasury Department says over 35 million Trump Accounts have been funded with more than $15 billion, invested in the S&P 500 for kids under 18.",
-      "url": "https://www.foxnews.com/politics/treasury-touts-trump-accounts-groundbreaking-success-15b-contributed-us-children",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-31T13:11:01-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/Newborns-eligible-for-1k-in-Trump-Accounts-SSA.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/world/trump-threatened-a-bigger-attack-against-cuba-what-that-might-look-like",
       "title": "Trump threatened a bigger attack against Cuba: What that might look like",
       "summary": "The Trump administration’s attack on Cuba this week has set the stage for further U.S. military retaliation against the island after its communist government signaled its unwillingness to make concessions for Washington. President Trump on Monday threatened to carry out an “overwhelming attack” on Cuba should it not…",
@@ -2865,70 +3050,6 @@
       "feed_id": "nn-politics"
     },
     {
-      "id": "fox-news:https://www.foxnews.com/us/drop-gun-police-bodycam-captures-fatal-nashville-stairwell-shooting-woman-shot-jaw",
-      "title": "'Drop the gun!': Police bodycam captures fatal Nashville stairwell shooting after woman shot in jaw",
-      "summary": "Newly released 911 audio and bodycam footage capture a frantic neighbor's call after a domestic shooting at downtown Nashville's Strobel House Apartments.",
-      "url": "https://www.foxnews.com/us/drop-gun-police-bodycam-captures-fatal-nashville-stairwell-shooting-woman-shot-jaw",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "us"
-      ],
-      "published": "2026-12-31T12:38:42-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/nashville-apt.png?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-us"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/dr-oz-takes-streets-confront-providers-deliver-warnings-alleged-healthcare-fraud",
-      "title": "Dr Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
-      "summary": "Dr. Mehmet Oz confronted Pennsylvania home care executives over alleged Medicaid billing for deceased patients, delivering warning letters near Harrisburg.",
-      "url": "https://www.foxnews.com/politics/dr-oz-takes-streets-confront-providers-deliver-warnings-alleged-healthcare-fraud",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-31T12:26:05-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/mehmet-oz-8-11-fox-news-001.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address",
-      "title": "Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address",
-      "summary": "Vladimir Putin vowed victory in his New Year's Eve address as a U.S.-brokered 48-hour ceasefire took effect and 700 prisoners were exchanged.",
-      "url": "https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-31T12:11:56-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/satan-2-missile-putin.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-world"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/politics/ilhan-omar-shredded-essay-vowing-survive-growing-scandal-multiple-investigations",
-      "title": "Ilhan Omar shredded for essay vowing to ‘survive’ growing scandal, multiple investigations",
-      "summary": "Ilhan Omar's essay calls the federal probe \"rooted in lies\" but stays silent on 80 grand jury subpoenas and claims about her 2000 derivative citizenship.",
-      "url": "https://www.foxnews.com/politics/ilhan-omar-shredded-essay-vowing-survive-growing-scandal-multiple-investigations",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "politics"
-      ],
-      "published": "2026-12-31T11:36:26-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/omar-mynett-hsi-raid-split.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-politics"
-    },
-    {
       "id": "newsnation:https://www.newsnationnow.com/world/trump-weighs-new-iran-strikes-mar-a-lago",
       "title": "Trump weighs new Iran strikes and tougher economic pressure",
       "summary": "Officials are also debating whether to cut Iran off further from the global economy.",
@@ -2944,22 +3065,6 @@
       "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-2311580215.jpg?w=900",
       "kind": "article",
       "feed_id": "nn-world"
-    },
-    {
-      "id": "fox-news:https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
-      "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
-      "summary": "Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.",
-      "url": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
-      "source": "Fox News",
-      "source_id": "fox-news",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-31T11:00:50-05:00",
-      "published_precision": "minute",
-      "thumbnail": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/iran-tehran-rally.jpg?ve=1&tl=1",
-      "kind": "article",
-      "feed_id": "fox-news-world"
     },
     {
       "id": "newsnation:https://www.newsnationnow.com/politics/trump-cuba-attack-congress",
@@ -3112,90 +3217,6 @@
       "feed_id": "nn-politics"
     },
     {
-      "id": "newsnation:https://www.newsnationnow.com/health/poopmaxxing-fibermaxxing-gut-health-trend",
-      "title": "'Poopmaxxing' explained, and what experts say about the gut health trend",
-      "summary": "Maxxing is Dictionary.com's word of the year.",
-      "url": "https://www.newsnationnow.com/health/poopmaxxing-fibermaxxing-gut-health-trend",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "health",
-        "us"
-      ],
-      "published": "2026-12-31T05:51:38+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2025/09/sittingontoiletGettyImages-1665519771-e1757090605313.jpg?w=800",
-      "kind": "article",
-      "feed_id": "nn-health"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/crime/idaho-college-killings/bryan-kohberger-evidence-victims-darren-gilbertson",
-      "title": "Bryan Kohberger investigator says evidence showed no ties to his victims",
-      "summary": "Kohberger's sisters' remarks caught Gilbertson’s attention, prompting him to clarify the conclusions he reached while investigating the case.",
-      "url": "https://www.newsnationnow.com/crime/idaho-college-killings/bryan-kohberger-evidence-victims-darren-gilbertson",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "latest"
-      ],
-      "published": "2026-12-31T05:06:29+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Untitled-June-29-2026-at-02.32.20-3-2026-12-30T233500.490.png?w=900",
-      "kind": "article",
-      "feed_id": "nn-latest"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/on-balance-with-leland-vittert/netanyahu-embarrassing-israel-dr-diker-on-the-government-crisis",
-      "title": "Netanyahu ‘embarrassing’ Israel: Dr. Diker on the government crisis",
-      "summary": "Israel's political power struggle is escalating as former Prime Minister Benjamin Netanyahu reportedly refuses to leave the official prime minister's residence, despite Gadi Eisenkot taking power. As Netanyahu disputes his departure, tensions are mounting across Israel, with violent protests, accusations of racist…",
-      "url": "https://www.newsnationnow.com/on-balance-with-leland-vittert/netanyahu-embarrassing-israel-dr-diker-on-the-government-crisis",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "world"
-      ],
-      "published": "2026-12-31T03:30:20+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/6b274b5cdc81d7.20311087.jpg?w=480",
-      "kind": "article",
-      "feed_id": "nn-world"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/katie-pavlich-tonight/gop-probes-organ-transplants-wealthy-foreign-nationals",
-      "title": "House GOP probes organ transplants for wealthy foreign nationals",
-      "summary": "More than 100,000 Americans are waiting for life-saving organ transplants, and roughly 13 die each day while awaiting a donor organ. Now, House Republicans are investigating whether donated organs are going to wealthy foreign nationals instead of critically ill Americans. An exclusive Washington Examiner investigation…",
-      "url": "https://www.newsnationnow.com/katie-pavlich-tonight/gop-probes-organ-transplants-wealthy-foreign-nationals",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "politics",
-        "health"
-      ],
-      "published": "2026-12-31T03:25:33+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/01/696825f8db0304.75388463.jpeg?w=900",
-      "kind": "article",
-      "feed_id": "nn-health"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/space/ufo/ufo-uap-disclosure-2026-review-luis-elizondo",
-      "title": "UFO expert predicts 'crazy ride' in 2027",
-      "summary": "In 2026, the Trump administration released over half a dozen UAP record tranches.",
-      "url": "https://www.newsnationnow.com/space/ufo/ufo-uap-disclosure-2026-review-luis-elizondo",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "latest",
-        "us",
-        "politics"
-      ],
-      "published": "2026-12-31T02:00:07+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/snapshot-2026-12-30T200614.255.jpg?w=900",
-      "kind": "article",
-      "feed_id": "nn-politics"
-    },
-    {
       "id": "yt:XjvA3WdvGiw",
       "title": "Socialists Don't Like Hearing This",
       "summary": "Why the political left love Politics of Envy",
@@ -3245,22 +3266,6 @@
       "kind": "video",
       "feed_id": "tousi-tv",
       "video_id": "3Ij__ZbbHQs"
-    },
-    {
-      "id": "newsnation:https://www.newsnationnow.com/us-news/strange/cushioning-dating-trend-keep-romantic-backups",
-      "title": "'Cushioning' dating trend: Singles keep romantic backups on standby",
-      "summary": "'Cushioning' is the dating trend of keeping romantic backups on standby — but it can come at the cost of trust.",
-      "url": "https://www.newsnationnow.com/us-news/strange/cushioning-dating-trend-keep-romantic-backups",
-      "source": "NewsNation",
-      "source_id": "newsnation",
-      "sections": [
-        "health"
-      ],
-      "published": "2026-12-30T23:28:37+00:00",
-      "published_precision": "minute",
-      "thumbnail": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/GettyImages-1423080498.jpg?w=900",
-      "kind": "article",
-      "feed_id": "nn-health"
     },
     {
       "id": "yt:_56m_negY-s",
@@ -6054,7 +6059,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.191370-06:00",
+      "checked": "2027-01-01T03:43:33.358526-06:00",
       "error": null
     },
     {
@@ -6064,7 +6069,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.238377-06:00",
+      "checked": "2027-01-01T03:43:33.511897-06:00",
       "error": null
     },
     {
@@ -6074,7 +6079,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.267010-06:00",
+      "checked": "2027-01-01T03:43:33.565478-06:00",
       "error": null
     },
     {
@@ -6084,7 +6089,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.288542-06:00",
+      "checked": "2027-01-01T03:43:33.618591-06:00",
       "error": null
     },
     {
@@ -6094,7 +6099,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.311494-06:00",
+      "checked": "2027-01-01T03:43:33.668323-06:00",
       "error": null
     },
     {
@@ -6104,7 +6109,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.388155-06:00",
+      "checked": "2027-01-01T03:43:33.783773-06:00",
       "error": null
     },
     {
@@ -6114,7 +6119,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.473883-06:00",
+      "checked": "2027-01-01T03:43:33.835892-06:00",
       "error": null
     },
     {
@@ -6124,7 +6129,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.493848-06:00",
+      "checked": "2027-01-01T03:43:33.881598-06:00",
       "error": null
     },
     {
@@ -6134,7 +6139,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.616226-06:00",
+      "checked": "2027-01-01T03:43:33.984437-06:00",
       "error": null
     },
     {
@@ -6144,7 +6149,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.653940-06:00",
+      "checked": "2027-01-01T03:43:34.049437-06:00",
       "error": null
     },
     {
@@ -6154,7 +6159,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.683132-06:00",
+      "checked": "2027-01-01T03:43:34.107648-06:00",
       "error": null
     },
     {
@@ -6164,7 +6169,7 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.715120-06:00",
+      "checked": "2027-01-01T03:43:34.316046-06:00",
       "error": null
     },
     {
@@ -6174,97 +6179,97 @@
       "ok": true,
       "count": 25,
       "http": 200,
-      "checked": "2026-12-31T20:08:53.803798-06:00",
+      "checked": "2027-01-01T03:43:34.483272-06:00",
       "error": null
     },
     {
       "id": "reuters-latest",
       "name": "Reuters — Latest",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 100,
-      "http": 200,
-      "checked": "2026-12-31T20:08:53.918041-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2027-01-01T03:43:34.558567-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-us",
       "name": "Reuters — U.S.",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/world/us&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 14,
-      "http": 200,
-      "checked": "2026-12-31T20:08:54.532835-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2027-01-01T03:43:40.384307-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-world",
       "name": "Reuters — World",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/world&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 92,
-      "http": 200,
-      "checked": "2026-12-31T20:08:54.749289-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2027-01-01T03:43:48.261985-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-business",
       "name": "Reuters — Business",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/business&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 36,
-      "http": 200,
-      "checked": "2026-12-31T20:08:55.145239-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2027-01-01T03:43:54.469240-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-markets",
       "name": "Reuters — Markets",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/markets&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 100,
-      "http": 200,
-      "checked": "2026-12-31T20:08:55.424561-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2027-01-01T03:44:00.927972-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-tech",
       "name": "Reuters — Technology",
       "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/technology&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 14,
-      "http": 200,
-      "checked": "2026-12-31T20:08:55.862385-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2027-01-01T03:44:06.702021-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-health",
       "name": "Reuters — Health",
       "url": "https://news.google.com/rss/search?q=when:7d+site:reuters.com/business/healthcare-pharmaceuticals&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 11,
-      "http": 200,
-      "checked": "2026-12-31T20:08:56.075879-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2027-01-01T03:44:12.058650-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "reuters-sports",
       "name": "Reuters — Sports",
       "url": "https://news.google.com/rss/search?q=when:24h+site:reuters.com/sports&hl=en-US&gl=US&ceid=US:en",
-      "ok": true,
-      "count": 69,
-      "http": 200,
-      "checked": "2026-12-31T20:08:56.278166-06:00",
-      "error": null
+      "ok": false,
+      "count": 0,
+      "http": 503,
+      "checked": "2027-01-01T03:44:18.886950-06:00",
+      "error": "HTTP 503; no RSS items returned"
     },
     {
       "id": "nn-latest",
       "name": "NewsNation — Latest",
       "url": "https://www.newsnationnow.com/feed/",
       "ok": true,
-      "count": 18,
+      "count": 14,
       "http": 200,
-      "checked": "2026-12-31T20:08:56.607096-06:00",
+      "checked": "2027-01-01T03:44:28.297318-06:00",
       "error": null
     },
     {
@@ -6274,7 +6279,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-31T20:08:56.784164-06:00",
+      "checked": "2027-01-01T03:44:28.332876-06:00",
       "error": null
     },
     {
@@ -6284,7 +6289,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-31T20:08:58.211205-06:00",
+      "checked": "2027-01-01T03:44:29.130077-06:00",
       "error": null
     },
     {
@@ -6294,7 +6299,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-31T20:08:58.959871-06:00",
+      "checked": "2027-01-01T03:44:29.833001-06:00",
       "error": null
     },
     {
@@ -6304,7 +6309,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-31T20:08:59.041047-06:00",
+      "checked": "2027-01-01T03:44:29.874729-06:00",
       "error": null
     },
     {
@@ -6314,7 +6319,7 @@
       "ok": true,
       "count": 50,
       "http": 200,
-      "checked": "2026-12-31T20:08:59.158175-06:00",
+      "checked": "2027-01-01T03:44:29.921624-06:00",
       "error": null
     },
     {
@@ -6325,7 +6330,7 @@
       "ok": true,
       "count": 15,
       "http": 200,
-      "checked": "2026-12-31T20:09:00.074768-06:00",
+      "checked": "2027-01-01T03:44:29.971272-06:00",
       "error": null,
       "method": "youtube-atom"
     },
@@ -6337,7 +6342,7 @@
       "ok": true,
       "count": 15,
       "http": 200,
-      "checked": "2026-12-31T20:09:00.206904-06:00",
+      "checked": "2027-01-01T03:44:30.244551-06:00",
       "error": null,
       "method": "youtube-atom"
     }
